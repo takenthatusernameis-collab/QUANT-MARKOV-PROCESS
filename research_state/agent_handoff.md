@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-28T20:44:41Z, HEAD `96cc00d`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `96cc00d` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.67s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `05d21ffa` → `96cc00d` is controller-bookkeeping (`git diff 05d21ff 96cc00d -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty).
+**Current verified state (2026-11-28T21:39:09Z, HEAD `15d7ab7`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `15d7ab7` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.52s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `96cc00d` → `15d7ab7` is controller-bookkeeping (`git diff 96cc00d 15d7ab7 -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty).
 
 **Verified 2026-11-28T20:43:03Z at HEAD `934a00c`** (working tree clean; venv present and functional, no rebuild needed):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
@@ -46,7 +46,7 @@ Determine whether Markov-process-based representations can produce a statistical
 
 ## Initial task message for the next agent
 
-**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `96cc00d` (`origin/main`; verified 2026-11-28T20:44:41Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
+**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `15d7ab7` (`origin/main`; verified 2026-11-28T21:39:09Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
 The only permitted bounded task is a stop-respecting re-verification at the then-current HEAD, following steps 1–4 below:
 1. Confirm the `AGENT_STOP` reason sha256 is `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`. This is the sha256 of the `REASON:` text with the `REASON: ` prefix stripped and the trailing newline removed — `sed -n 's/^REASON: //p' AGENT_STOP | tr -d '\n' | sha256sum`. It is NOT the whole-file hash: `sha256sum AGENT_STOP` yields `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (whole file, for reference only).
 2. Confirm frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
@@ -72,6 +72,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-11-28T20:41:15Z @ `7162f9ce` — 19 passed in 1.46s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T20:43:03Z @ `934a00c` — 19 passed in 1.46s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T20:44:00Z @ `1c5ff86f` — 19 passed in 1.47s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
-- 2026-11-28T20:44:41Z @ `96cc00d` — 19 passed in 1.67s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
+- 2026-11-28T21:39:09Z @ `15d7ab7` — 19 passed in 1.52s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 
 (End of file)
