@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-28T22:46:28Z, HEAD `6460996`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `6460996` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.48s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `336375b` → `6460996` is controller-bookkeeping; only this handoff changed.
+**Current verified state (2026-11-28T23:41:28Z, HEAD `9b3c446`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `9b3c446` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.71s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `6460996` → `9b3c446` is controller-bookkeeping; only this handoff changed.
 
 **Verified 2026-11-28T20:43:03Z at HEAD `934a00c`** (working tree clean; venv present and functional, no rebuild needed):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
@@ -83,6 +83,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-11-28T22:45:50Z @ `336375b` — 19 passed in 1.50s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
 - 2026-11-28T22:46:28Z @ `6460996` — 19 passed in 1.48s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
-- 2026-11-28T23:40:59Z @ `4b9e9c8` — 19 passed in 1.45s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
+- 2026-11-28T23:41:28Z @ `9b3c446` — 19 passed in 1.71s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
 (End of file)
