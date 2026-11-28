@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-28T21:41:03Z, HEAD `20a3dea`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `20a3dea` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.43s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `08e5b7b` → `20a3dea` is controller-bookkeeping (`git diff 08e5b7b 20a3dea -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty); only stray redirect artifacts `out0`/`out5` and this handoff changed.
+**Current verified state (2026-11-28T21:41:24Z, HEAD `0db1e1d`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `0db1e1d` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.50s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `20a3dea` → `0db1e1d` is controller-bookkeeping (`git diff 20a3dea 0db1e1d -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty); only this handoff changed.
 
 **Verified 2026-11-28T20:43:03Z at HEAD `934a00c`** (working tree clean; venv present and functional, no rebuild needed):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
@@ -15,8 +15,8 @@
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `20a3dea`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-28T21:41:03Z (stop-respecting re-verification at HEAD `20a3dea`; NO_NEW_INFORMATION)
+**Status:** `COMPLETE` (HEAD `0db1e1d`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
+**Updated:** 2026-11-28T21:41:24Z (stop-respecting re-verification at HEAD `0db1e1d`; NO_NEW_INFORMATION)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
@@ -75,5 +75,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-11-28T21:39:09Z @ `15d7ab7` — 19 passed in 1.52s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T21:40:00Z @ `08e5b7b` — 19 passed in 1.58s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T21:41:03Z @ `20a3dea` — 19 passed in 1.43s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping + stray `out0`/`out5` redirect artifacts; research-content diff empty)
+- 2026-11-28T21:41:24Z @ `0db1e1d` — 19 passed in 1.50s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
 (End of file)
