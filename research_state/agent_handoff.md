@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-28T19:42:47Z, HEAD `e076ad3`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `e076ad3` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.76s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `8b4755d` → `e076ad3` is controller-bookkeeping.
+**Current verified state (2026-11-28T19:45:00Z, HEAD `345a6ba`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `345a6ba` complete; venv present and functional (no rebuild needed; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.45s EXIT:0, protected files unchanged, `data/` absent). No new information. Research content unchanged. HEAD advance `e076ad3` → `345a6ba` is controller-bookkeeping.
 
 **Re-verified 2026-11-28T19:41:03Z**: Identical results at HEAD `8b4755d` (reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.65s EXIT:0, protected files unchanged, `data/` absent). NO_NEW_INFORMATION.
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
@@ -66,6 +66,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-11-28T18:48:37Z @ `ab763e9` — 19 passed in 1.62s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T18:49:58Z @ `8645300` — 19 passed in 1.49s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 - 2026-11-28T19:37:17Z @ `3cab24a` — 19 passed in 1.65s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
-- 2026-11-28T19:40:00Z @ `b0622cc` — 19 passed in 1.49s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
+- 2026-11-28T19:45:00Z @ `345a6ba` — 19 passed in 1.45s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION)
 
 (End of file)
