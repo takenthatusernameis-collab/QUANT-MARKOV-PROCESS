@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-29T23:02:44Z, HEAD `17c9ef6`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `17c9ef6` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.50s EXIT:0**; `data/` absent; research-content diff `10aab79`→`17c9ef6` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged. Per PE-001, no near-identical session entry appended.
+**Current verified state (2026-11-29T23:54:12Z, HEAD `e92c2f0`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `e92c2f0` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.53s EXIT:0**; `data/` absent; research-content diff `17c9ef6`→`e92c2f0` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged. Per PE-001, no near-identical session entry appended.
 **Verified 2026-11-29T21:52:50Z at HEAD `bbab01e`** (working tree clean; venv rebuilt from `requirements.txt` and functional):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
@@ -9,13 +9,13 @@
 - Key artifacts: present: `AGENT_STOP`, `research/final_decision_report.md`, `research/forecasts/cross_family_validation_comparison.md`, `src/holdout_runner.py`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/holdout_evaluation_manifest_template.json`, `research_state/prompt_evolution.md`
 - Prompt-evolution ledger: `research_state/prompt_evolution.md` — PE-001, PE-002 pending; none accepted
 - Protected diff / data / env: `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged; `data/` absent (gitignored); scratch venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional this session
-- Verification summary: All four checks pass at HEAD `20d391e`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.68s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits.
+- Verification summary: All four checks pass at HEAD `e92c2f0`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.53s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits.
 
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `17c9ef6`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-29T23:02:44Z (stop-respecting re-verification at HEAD `17c9ef6`; NO_NEW_INFORMATION; scratch venv present and functional)
+**Status:** `COMPLETE` (HEAD `e92c2f0`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
+**Updated:** 2026-11-29T23:54:12Z (stop-respecting re-verification at HEAD `e92c2f0`; NO_NEW_INFORMATION; scratch venv present and functional)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
@@ -196,3 +196,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-11-29T23:00:42Z @ `10aab79` — 19 passed in 1.56s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `f35721b`→`10aab79` is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
 - 2026-11-29T23:02:44Z @ `17c9ef6` — 19 passed in 1.50s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `10aab79`→`17c9ef6` is controller-bookkeeping; research-content diff empty; only this handoff changed)
+- 2026-11-29T23:54:12Z @ `e92c2f0` — 19 passed in 1.53s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `17c9ef6`→`e92c2f0` is controller-bookkeeping; research-content diff empty; only this handoff changed)
+
+(End of file - total 201 lines)
