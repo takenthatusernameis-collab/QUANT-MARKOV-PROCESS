@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-29T00:33:46Z, HEAD `513418241957065c62e01edaca87a7ee1d2d9e2d`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `513418241957065c62e01edaca87a7ee1d2d9e2d` complete; venv present and functional; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.08s EXIT:0, protected files unchanged, `data/` absent. No new information. Research content unchanged. HEAD advance is controller-bookkeeping.
+**Current verified state (2026-11-29T00:35:12Z, HEAD `eaf9d95666c1ca8cccfd054d6ee828a49aca3a27`, working tree clean): `NO_NEW_INFORMATION`**. Stop-respecting re-verification at HEAD `eaf9d95666c1ca8cccfd054d6ee828a49aca3a27` complete; venv present and functional; reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 0.98s EXIT:0, protected files unchanged, `data/` absent. No new information. Research content unchanged. HEAD advance is controller-bookkeeping.
 
 **Verified 2026-11-28T20:43:03Z at HEAD `934a00c`** (working tree clean; venv present and functional, no rebuild needed):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
