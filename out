@@ -1,6 +1,6 @@
-Traceback (m.......                                                      [100%]
-19 passed in 1.00s
- "<frozen runpy>", line 88, in _run_code
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
   File "/home/runner/work/QUANT-MARKOV-PROCESS/QUANT-MARKOV-PROCESS/src/holdout_runner.py", line 854, in <module>
     raise SystemExit(main())
                      ^^^^^^
