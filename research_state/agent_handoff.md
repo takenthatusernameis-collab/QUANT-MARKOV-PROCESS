@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-29T23:54:12Z, HEAD `e92c2f0`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `e92c2f0` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.53s EXIT:0**; `data/` absent; research-content diff `17c9ef6`→`e92c2f0` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged. Per PE-001, no near-identical session entry appended.
+**Current verified state (2026-11-29T23:55:43Z, HEAD `b8a7316`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `b8a7316` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.60s EXIT:0**; `data/` absent; research-content diff `e92c2f0`→`b8a7316` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged. Per PE-001, no near-identical session entry appended.
 **Verified 2026-11-29T21:52:50Z at HEAD `bbab01e`** (working tree clean; venv rebuilt from `requirements.txt` and functional):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
@@ -9,13 +9,13 @@
 - Key artifacts: present: `AGENT_STOP`, `research/final_decision_report.md`, `research/forecasts/cross_family_validation_comparison.md`, `src/holdout_runner.py`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/holdout_evaluation_manifest_template.json`, `research_state/prompt_evolution.md`
 - Prompt-evolution ledger: `research_state/prompt_evolution.md` — PE-001, PE-002 pending; none accepted
 - Protected diff / data / env: `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged; `data/` absent (gitignored); scratch venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional this session
-- Verification summary: All four checks pass at HEAD `e92c2f0`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.53s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits.
+- Verification summary: All four checks pass at HEAD `b8a7316`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.60s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits.
 
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `e92c2f0`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-29T23:54:12Z (stop-respecting re-verification at HEAD `e92c2f0`; NO_NEW_INFORMATION; scratch venv present and functional)
+**Status:** `COMPLETE` (HEAD `b8a7316`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
+**Updated:** 2026-11-29T23:55:43Z (stop-respecting re-verification at HEAD `b8a7316`; NO_NEW_INFORMATION; scratch venv present and functional)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
@@ -45,7 +45,7 @@ Determine whether Markov-process-based representations can produce a statistical
 
 ## Initial task message for the next agent
 
-**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `17c9ef6` (`origin/main`; verified 2026-11-29T23:02:44Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
+**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `b8a7316` (`origin/main`; verified 2026-11-29T23:55:43Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
 The only permitted bounded task is a stop-respecting re-verification at the then-current HEAD, following steps 1–4 below:
 1. Confirm the `AGENT_STOP` reason sha256 is `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`. This is the sha256 of the `REASON:` text with the `REASON: ` prefix stripped and the trailing newline removed — `sed -n 's/^REASON: //p' AGENT_STOP | tr -d '\n' | sha256sum`. It is NOT the whole-file hash: `sha256sum AGENT_STOP` yields `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (whole file, for reference only).
 2. Confirm frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
@@ -197,5 +197,6 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 
 - 2026-11-29T23:02:44Z @ `17c9ef6` — 19 passed in 1.50s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `10aab79`→`17c9ef6` is controller-bookkeeping; research-content diff empty; only this handoff changed)
 - 2026-11-29T23:54:12Z @ `e92c2f0` — 19 passed in 1.53s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `17c9ef6`→`e92c2f0` is controller-bookkeeping; research-content diff empty; only this handoff changed)
+- 2026-11-29T23:55:43Z @ `b8a7316` — 19 passed in 1.60s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `e92c2f0`→`b8a7316` is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
 (End of file - total 201 lines)
