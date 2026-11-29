@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-29T15:35:39Z, HEAD `931549b`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `931549b` complete; venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1 (`no flag` EXIT:2, `--execute-holdout` EXIT:2, `--execute-holdout --protocol-hash deadbeef` EXIT:2, good-hash+missing-`data/` EXIT:1 `FileNotFoundError: features data not found .../data/processed/features.parquet`, holdout not executed); tests **19 passed in 1.32s EXIT:0**; `data/` absent. No new information. Research content unchanged (HEAD advance `6036ce1`→`931549b` is controller-bookkeeping; `git diff 6036ce1 931549b -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; only this handoff changed). Per PE-001, no near-identical session entry appended to history beyond this consolidated refresh.
+**Current verified state (2026-11-29T15:37:04Z, HEAD `be810b4`, working tree clean): `NO_NEW_INFORMATION`.** Stop-respecting re-verification at HEAD `be810b4` complete; venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1 (`no flag` EXIT:2, `--execute-holdout` EXIT:2, `--execute-holdout --protocol-hash deadbeef` EXIT:2, good-hash+missing-`data/` EXIT:1 `FileNotFoundError: features data not found .../data/processed/features.parquet`, holdout not executed); tests **19 passed in 1.23s EXIT:0**; `data/` absent. No new information. Research content unchanged (HEAD advance `931549b`→`be810b4` is controller-bookkeeping; `git diff 931549b be810b4 -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; only this handoff changed). Per PE-001, no near-identical session entry appended to history beyond this consolidated refresh.
 **Verified 2026-11-29T11:30:35Z at HEAD `a0ad0a8`** (working tree clean; venv present and functional, no rebuild needed):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
@@ -14,8 +14,8 @@
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `931549b`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-29T15:35:39Z (stop-respecting re-verification at HEAD `931549b`; NO_NEW_INFORMATION; venv present and functional)
+**Status:** `COMPLETE` (HEAD `be810b4`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
+**Updated:** 2026-11-29T15:37:04Z (stop-respecting re-verification at HEAD `be810b4`; NO_NEW_INFORMATION; venv present and functional)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
