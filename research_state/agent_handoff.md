@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-30T03:46:49Z, HEAD `7b19394`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `7b19394` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.10s EXIT:0**; `data/` absent; research-content diff `e5a4324`→`7b19394` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged.
+**Current verified state (2026-11-30T03:47:13Z, HEAD `7b19394`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `7b19394` complete; scratch venv present and functional; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 1.00s EXIT:0**; `data/` absent; research-content diff `e5a4324`→`7b19394` empty (HEAD advance is controller-bookkeeping; only this handoff changed). Research content unchanged.
 **Verified 2026-11-30T03:22:56Z at HEAD `7cbfbd7`** (working tree clean; scratch venv present and functional):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
@@ -15,7 +15,7 @@
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
 **Status:** `COMPLETE` (HEAD `7b19394`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-30T03:46:49Z (stop-respecting re-verification at HEAD `7b19394`; NO_NEW_INFORMATION; scratch venv present and functional)
+**Updated:** 2026-11-30T03:47:13Z (stop-respecting re-verification at HEAD `7b19394`; NO_NEW_INFORMATION; scratch venv present and functional)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
