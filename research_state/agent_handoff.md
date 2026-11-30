@@ -1,6 +1,6 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-11-30T16:22:43Z, HEAD `3e58e44`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `3e58e44` complete (this session); scratch venv present and functional (Python 3.12.3); reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 0.99s EXIT:0**; `data/` absent; protected files unchanged; research-content diff empty (HEAD advance `e5c3eb8`→`3e58e44` is controller-bookkeeping; only this handoff changed). Research content unchanged.
+**Current verified state (2026-11-30T17:03:28Z, HEAD `01d4a51`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `3e58e44` complete (this session); scratch venv present and functional (Python 3.12.3); reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062`; guard refusals EXIT:2/2/2/1; tests **19 passed in 0.99s EXIT:0**; `data/` absent; protected files unchanged; research-content diff empty (HEAD advance `e5c3eb8`→`3e58e44` is controller-bookkeeping; only this handoff changed). Research content unchanged.
 **Verified 2026-11-30T03:51:00Z at HEAD `08404ab`** (working tree clean; scratch venv present and functional):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
@@ -14,8 +14,8 @@
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `e5c3eb8`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
-**Updated:** 2026-11-30T16:22:21Z (stop-respecting re-verification at HEAD `e5c3eb8`; prior task completed; NO_NEW_INFORMATION; scratch venv present and functional this session)
+**Status:** `COMPLETE` (HEAD `01d4a51`; stop-respecting re-verification complete, NO_NEW_INFORMATION)
+**Updated:** 2026-11-30T17:03:28Z (stop-respecting re-verification at HEAD `01d4a51`; prior task completed; NO_NEW_INFORMATION; scratch venv present and functional this session)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
