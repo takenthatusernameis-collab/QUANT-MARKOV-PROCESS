@@ -1,7 +1,7 @@
 # Durable handoff — Quant Markov Process
 
-**Current verified state (2026-12-01T22:09:54Z, HEAD `c05b674`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `7181b65`→`c05b674` complete (this session); scratch venv present and functional (Python 3.12.3); reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.66s EXIT:0**; `data/` absent; protected files unchanged. Research content unchanged. Per PE-001, refreshed in place (no new checkpoint appended).
-**Verified 2026-12-01T06:44:39Z at HEAD `5df2ec9`** (working tree clean; scratch venv present and functional):
+**Current verified state (2026-12-01T22:10:45Z, HEAD `db623da`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `c05b674`→`db623da` complete (this session); scratch venv present and functional (Python 3.12.3); reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.46s EXIT:0**; `data/` absent; protected files unchanged. Research content unchanged. Per PE-001, refreshed in place (no new checkpoint appended).
+**Verified 2026-12-01T22:09:54Z at HEAD `c05b674`** (working tree clean; scratch venv present and functional):
 - `AGENT_STOP` reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`, reference only).
 - Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum` and `--print-protocol-hash` EXIT:0.
 - Holdout-guard refusals: no flag EXIT:2; `--execute-holdout` EXIT:2; `--execute-holdout --protocol-hash deadbeef` EXIT:2; good hash + missing `data/` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`, holdout not executed).
@@ -14,8 +14,8 @@
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `c05b674`; stop-respecting re-verification complete, NO_NEW_INFORMATION; venv present and functional this session)
-**Updated:** 2026-12-01T22:09:54Z (stop-respecting re-verification at HEAD `7181b65`→`c05b674`; prior task completed; NO_NEW_INFORMATION; scratch venv present and functional this session; refreshed in place per PE-001)
+**Status:** `COMPLETE` (HEAD `db623da`; stop-respecting re-verification complete, NO_NEW_INFORMATION; venv present and functional this session)
+**Updated:** 2026-12-01T22:10:45Z (stop-respecting re-verification at HEAD `c05b674`→`db623da`; prior task completed; NO_NEW_INFORMATION; scratch venv present and functional this session; refreshed in place per PE-001)
 ## Mission
 
 Determine whether Markov-process-based representations can produce a statistically robust, executable-after-costs predictive edge in liquid cryptocurrency markets. Research-only; no approved live-trading or deployment path.
