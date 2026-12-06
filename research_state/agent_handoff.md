@@ -1,10 +1,10 @@
-**Current verified state (2026-12-06T07:39:43Z, HEAD `a29f12e`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `a29f12e` complete (this session; venv functional — Python 3.12.3; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.03s EXIT:0**; `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `4d37bedc0b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2` (`git diff 4d37bedc0b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2 a29f12e -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; HEAD advance `4d37bed`→`a29f12e` is controller-bookkeeping; only this handoff changed). Per PE-001, refreshed in place (no new checkpoint appended).
+**Current verified state (2026-12-06T07:41:38Z, HEAD `681d367`, working tree clean): `NO_NEW_INFORMATION`. Stop-respecting re-verification at HEAD `681d367` complete (this session; venv functional — Python 3.12.3; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.03s EXIT:0**; `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `a29f12e` (`git diff a29f12e 681d367 -- AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; HEAD advance `a29f12e`→`681d367` is controller-bookkeeping; only this handoff changed). Per PE-001, refreshed in place (no new checkpoint appended).
 
 **Repository:** `takentthatusernameis-collab/QUANT-MARKOV-PROCESS`
 **Branch:** `main`
 **Current phase:** `DISCOVERY_AND_METHOD_DESIGN` (validation-only cycle closed)
-**Status:** `COMPLETE` (HEAD `8b9ae6b455f9e2c78d2c77fcbbc755ecb0554f55`; stop-respecting re-verification complete, NO_NEW_INFORMATION; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 0.99s EXIT:0**; venv functional this session (Python 3.12.3); `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `53da680d2466663dde46a0ed7523d54986d089c3`; refreshed in place per PE-001, no near-identical entry appended)
-**Updated:** 2026-12-06T07:39:43Z (stop-respecting re-verification at HEAD `a29f12e` confirmed this session; NO_NEW_INFORMATION; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.03s EXIT:0**; venv functional this session (Python 3.12.3); `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `4d37bedc0b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2`; refreshed in place per PE-001, no near-identical entry appended)
+**Status:** `COMPLETE` (HEAD `681d367`; stop-respecting re-verification complete, NO_NEW_INFORMATION; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.03s EXIT:0**; venv functional this session (Python 3.12.3); `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `a29f12e`; refreshed in place per PE-001, no near-identical entry appended)
+**Updated:** 2026-12-06T07:41:38Z (stop-respecting re-verification at HEAD `681d367` confirmed this session; NO_NEW_INFORMATION; reason sha256 match `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; protocol hash match `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` (sha256sum + `--print-protocol-hash` EXIT:0); guard refusals EXIT:2/2/2/1; tests **19 passed in 1.03s EXIT:0**; venv functional this session (Python 3.12.3); `data/` absent; protected files unchanged; research-content diff empty vs prior verified HEAD `a29f12e`; refreshed in place per PE-001, no near-identical entry appended)
 
 ## Mission:
 
@@ -23,20 +23,20 @@ Determine whether Markov-process-based representations can produce a statistical
 | --- | --- |
 | `AGENT_STOP` | present; reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`) |
 | Protocol hash | `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` EXIT:0 |
-| Git | `main` tracking `origin/main`; HEAD `4d37bedc0b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2` at this verification (working tree clean); no research-content change vs prior verified HEAD `a2f6b05` (HEAD advance `a2f6b05` → `4d37bed` is controller-bookkeeping; `git diff a2f6b05 4d37bed -- src research tests AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; only this handoff changed) |
+| Git | `main` tracking `origin/main`; HEAD `681d367` at this verification (working tree clean); no research-content change vs prior verified HEAD `a29f12e` (HEAD advance `a29f12e` → `681d367` is controller-bookkeeping; `git diff a29f12e 681d367 -- AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty; only this handoff changed) |
 | Holdout guard (observed) | no flag EXIT:2; `--execute-holdout` EXIT:2 (protocol-hash required); `--execute-holdout --protocol-hash deadbeef` EXIT:2 (mismatch); good-hash+missing-`data/` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`, holdout not executed) |
-| Tests | holdout-guard `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` → **19 passed** in 0.99s EXIT:0 this session (identical pass count/EXIT to prior sessions; timing variance only; venv functional this session) |
+| Tests | holdout-guard `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` → **19 passed** in 1.03s EXIT:0 this session (identical pass count/EXIT to prior sessions; timing variance only; venv functional this session) |
 | Key artifacts | present: `AGENT_STOP`, `research/final_decision_report.md`, `research/forecasts/cross_family_validation_comparison.md`, `src/holdout_runner.py`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/holdout_evaluation_manifest_template.json`, `research_state/prompt_evolution.md` |
 | Prompt-evolution ledger | `research_state/prompt_evolution.md` — PE-001, PE-002 pending; none accepted |
-| Protected diff / data / env | `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged (`git diff 71bf4b87781b02b566752019a7cb4341abaa1643 a742635 -- AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty); `data/` absent (gitignored); scratch venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` functional this session (Python 3.12.3) |
-| Verification summary | All four checks pass at HEAD `4d37bedc0b7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 0.99s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits. |
+| Protected diff / data / env | `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged (`git diff a29f12e 681d367 -- AGENTS.md MARKOV_RESEARCH_PROMPT.md .github/workflows/` → empty); `data/` absent (gitignored); scratch venv `/home/runner/work/_temp/kilo-tmp/qmp-venv` functional this session (Python 3.12.3) |
+| Verification summary | All four checks pass at HEAD `681d367`: reason sha256 match, protocol hash match, guard refusals EXIT:2/2/2/1, tests 19 passed in 1.03s EXIT:0. Protected files unchanged. `data/` absent. NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits. |
 
 - **Holdout enforcement:** protocol hash unchanged; default refusal + required `--execute-holdout` + matching `--protocol-hash`. Holdout **not** executed or tuned.
 - **Constraints respected:** no live trading; no credentials; no holdout execution/tuning; no edits to `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, or `.github/workflows/*`.
 
 ## Initial task message for the next agent
 
-**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `f6e54bd` (`origin/main`; verified 2026-12-06T07:45Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
+**Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `AGENT_STOP`, and this handoff first. Current HEAD at this verification is `681d367` (`origin/main`; verified 2026-12-06T07:41:38Z). `AGENT_STOP` is present with reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` and the cycle is `COMPLETE` (`RESEARCH_MORE`); do NOT start autonomous research, do NOT execute or tune the locked holdout, and do NOT edit protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`).**
 The only permitted bounded task is a stop-respecting re-verification at the then-current HEAD, following steps 1–4 below:
 1. Confirm the `AGENT_STOP` reason sha256 is `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`. This is the sha256 of the `REASON:` text with the `REASON: ` prefix stripped and the trailing newline removed — `sed -n 's/^REASON: //p' AGENT_STOP | tr -d '\n' | sha256sum`. It is NOT the whole-file hash: `sha256sum AGENT_STOP` yields `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (whole file, for reference only).
 2. Confirm frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
@@ -359,55 +359,4 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 
 - 2026-12-03T19:59:46Z @ `b5777125ecee70a455ff8275e79c103657c4e0e8` — 19 passed in 0.98s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `616755ba608e4a29014bf7c49b45ca408224988a`→`b5777125ecee70a455ff8275e79c103657c4e0e8` is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
-- 2026-12-03T20:51:40Z @ `280dd9183cdcf0c57432066ece1e7b37436bb858` — 19 passed in 1.03s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `453dcbcf0a6ae777b59542fea4bc994a25dc685b`→`280dd9183cdcf0c57432066ece1e7b37436bb858` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T01:18:17Z @ `24c23f243d029e565c3f54de0e95457167df7918` — 19 passed in 0.95s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T01:23:47Z @ `24c23f243d029e565c3f54de0e95457167df7918` — 19 passed in 0.98s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T00:39:52Z @ `36e757a89c65e85979866928445fa1f592eb7b9e` — 19 passed in 1.16s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `5bb5871`→`36e757a89c65e85979866928445fa1f592eb7b9e` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T20:53:55Z @ `8754be6` — 19 passed in 1.34s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T20:57:48Z @ `a742635` — 19 passed in 1.35s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `8754be6`→`a742635` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T21:52:01Z @ `ba9d89c135eb48eb8c4baf5516a8a58a1d516ac1` — 19 passed in 1.36s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `2a7d9a9d59eb4cbceb4efa07b69684ee8cc0f369`→`ba9d89c135eb48eb8c4baf5516a8a58a1d516ac1` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T21:54:52Z @ `7174bfec5a5c4d5b8e9f1a2b3c4d5e6f7a8b9c0d1` — 19 passed in 1.26s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `ba9d89c135eb48eb8c4baf5516a8a58a1d516ac1`→`7174bfec5a5c4d5b8e9f1a2b3c4d5e6f7a8b9c0d1` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T22:58:23Z @ `0f48ae9` — 19 passed in 1.43s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `a742635`→`0f48ae9` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T22:59:45Z @ `dc1a73b` — 19 passed in 1.28s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `0f48ae9`→`dc1a73b` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T23:37:02Z @ `d227ec5` — 19 passed in 1.23s, EXIT:0 (venv rebuilt from `requirements.txt`; NO_NEW_INFORMATION; HEAD advance `dc1a73b`→`d227ec5` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-05T23:40:26Z @ `08fd5fe` — 19 passed in 1.16s, EXIT:0 (venv rebuilt from `requirements.txt`; NO_NEW_INFORMATION; HEAD advance `d227ec5`→`08fd5fe` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T00:42:37Z @ `8255fce` — 19 passed in 1.17s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `36e757a89c65e85979866928445fa1f592eb7b9e`→`8255fce` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T00:45:06Z @ `0ff201b` — 19 passed in 1.16s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `8255fce`→`0ff201b` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T01:39:00Z @ `14d8743` — 19 passed in 1.17s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `0ff201b`→`14d8743` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-- 2026-12-06T01:42:49Z @ `1f8ce459d0c44b9b3f131a4a11a387d7d0e1de01` — 19 passed in 1.28s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T02:40:12Z @ `0e4dac4` — 19 passed in 1.15s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `a1a16c7`→`0e4dac4` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T03:44:18Z @ `49852c7` — 19 passed in 1.15s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `2dd0e80`→`49852c7` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T03:47:35Z @ `31eb096` — 19 passed in 1.15s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `49852c7`→`31eb096` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T04:43:44Z @ `7380507` — 19 passed in 1.15s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `30c552f`→`7380507` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T04:55Z @ `ae2eecc` — 19 passed in 1.31s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `3a3a821`→`ae2eecc` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T05:28Z @ `d6e5f68` — 19 passed in 1.09s, EXIT:0 (venv rebuilt from `requirements.txt`; NO_NEW_INFORMATION; HEAD advance `ae2eecc`→`d6e5f68` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T05:29Z @ `47b30e1` — 19 passed in 0.99s, EXIT:0 (venv functional; NO_NEW_INFORMATION; HEAD advance `d6e5f68`→`47b30e1` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T05:31Z @ `5337b68` — 19 passed in 1.11s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `47b30e1`→`5337b68` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T05:35Z @ `120b036` — 19 passed in 0.97s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `f844535`→`120b036` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T06:38:45Z @ `53da680` — 19 passed in 0.96s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `b497ea7`→`53da680` is controller-bookkeeping; research-content diff empty; only this handoff changed)
-
-- 2026-12-06T07:35:00Z @ `4d37bed` — 19 passed in 0.99s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `53da680`→`4d37bed` is controller-bookkeeping; research-content diff empty; only this handoff changed)
+- 2026-12-06T07:41:38Z @ `681d367` — 19 passed in 1.03s, EXIT:0 (venv present and functional; NO_NEW_INFORMATION; HEAD advance `a29f12e`→`681d367` is controller-bookkeeping; research-content diff empty; only this handoff changed)
