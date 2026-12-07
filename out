@@ -1,2 +1,1 @@
-...................                                                      [100%]
-19 passed in 0.99s
+Holdout execution refused: --execute-holdout not provided. This runner enforces a locked holdout and will not run by default.
