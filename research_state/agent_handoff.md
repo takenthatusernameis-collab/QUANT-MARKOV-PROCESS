@@ -371,3 +371,5 @@ Repeated stop-respecting re-verifications at successive controller-bookkeeping H
 - 2026-12-15T04:39:57Z @ `f559e87f1e8457fa44b63fdc7310c2959defb93b` — 19 passed in 0.95s, EXIT:0 (venv present and functional, Python 3.12.3; NO_NEW_INFORMATION; HEAD advance `e98631b255400ffa12e6f687867633782d1c5462` → `f559e87f1e8457fa44b63fdc7310c2959defb93b` is controller-bookkeeping; research-content diff empty; only this handoff changed)
 
 - 2026-12-15T04:45:32Z @ `ffb05aa` — 19 passed in 0.97s, EXIT:0 (venv present and functional, Python 3.12.3; NO_NEW_INFORMATION; HEAD advance `f559e87f1e8457fa44b63fdc7310c2959defb93b` → `ffb05aa` is controller-bookkeeping; research-content diff empty; only this handoff changed)
+
+- 2026-12-15T05:43:54Z @ `e1409c91304466524b24a35065ff126717e10415` — 19 passed in 0.95s, EXIT:0 (venv present and functional, Python 3.12.3; NO_NEW_INFORMATION; reason sha256 match, protocol hash match, guard refusals match; HEAD advance `ffb05aa`→`e1409c91304466524b24a35065ff126717e10415` is controller-bookkeeping; research-content diff empty; only this handoff changed)
