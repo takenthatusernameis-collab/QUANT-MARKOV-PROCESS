@@ -1,10 +1,10 @@
 # Research handoff — Markov process validation cycle
 
-**Current verified state (2026-12-20T11:59:12Z, HEAD `8b8dfb91`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh uncommitted): `NO_NEW_INFORMATION`.**
+**Current verified state (2026-12-20T12:00:50Z, HEAD `4a51e33d`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh uncommitted): `NO_NEW_INFORMATION`.**
 
 This session's stop-respecting re-verification at HEAD `8b8dfb91` (2026-12-20T11:59:12Z; controller-bookkeeping commit touching only `research_state/agent_handoff.md`, advancing from `2a755e0a`) returned identical results: reason/protocol hashes match, five guard refusals EXIT:2/EXIT:1 as expected, 19 tests passed EXIT:0, protected files unchanged, `data/` absent, research-content diff empty vs `ea225091`. Logs: `/home/runner/work/_temp/kilo-tmp/reverify_out/guard_noargs.out`, `guard_badflag.out`, `guard_no_hash.out`, `guard_bad_hash.out`, `guard_good_hash_no_data.out` and `tests_8b8dfb91.log`.
 
-That refresh was committed by the controller as HEAD `8b8dfb91` (2026-12-20T11:58:38Z), touching only this handoff (12 insertions, 12 deletions), advancing from `2a755e0a`. This session re-verified at `8b8dfb91` (2026-12-20T11:59:12Z) with identical results; logs are `guard_noargs.out`–`guard_good_hash_no_data.out` and `tests_8b8dfb91.log` in the same directory.
+That refresh was committed by the controller as HEAD `8b8dfb91` (2026-12-20T11:58:38Z), touching only this handoff (12 insertions, 12 deletions), advancing from `2a755e0a`. A later controller checkpoint `4a51e33d` (2026-12-20T12:00:07Z) again touched only this handoff (12 insertions, 12 deletions), advancing from `8b8dfb91`. This session re-verified at `4a51e33d` (2026-12-20T12:00:50Z) with identical results; logs are `guard_noargs.out`–`guard_good_hash_no_data.out` and `tests_4a51e33d.log` in `/tmp/` (scratch logs from this session; the repo-copy logs from the prior session remain in `/home/runner/work/_temp/kilo-tmp/reverify_out/`).
 
 The prior handoff text referenced HEAD `732c742a` (2026-12-20T10:55:06Z), an earlier controller-bookkeeping commit. The prior refresh targeted HEAD `f6d27d14` (2026-12-20T10:57:22Z); that content is now committed as `f6d27d14`. Code/research content remains at prior verified HEAD `ea225091`.
 
@@ -20,13 +20,13 @@ It is complete as a stop-respecting re-verification. The prior session re-verifi
 
 The research decision is recorded in `research/final_decision_report.md` and `AGENT_STOP`: the validation-only cycle is complete; H1–H5 groundwork for C1/HMM and C2/HOM (1h BTCUSDT) was evaluated with forecast validation, economic dry-run, and robustness checks (period Q1/Q2, ETHUSDT asset, negative controls). Evidence does not support a net-after-cost predictive edge: the economic dry-run produced zero trades (forecast means well below cost thresholds); C2/HOM shows weak/negative signal vs white noise on CRPS and no log-score edge vs white noise; C1/HMM log-score edge is not consistently robust (no significant edge vs EWMA on log score; EWMA better on CRPS; period/asset instability); negative controls confirm limited/fragile skill. Decision: RESEARCH_MORE only with materially different model families/state representations or cost/decision assumptions; the locked holdout was not executed and is not authorized in-session.
 
-## Verification evidence (current refresh at 2026-12-20T11:59:12Z, HEAD `8b8dfb91`)
+## Verification evidence (current refresh at 2026-12-20T12:00:50Z, HEAD `4a51e33d`)
 
 | Check | Result |
 | --- | --- |
 | `AGENT_STOP` | Present. Reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`; whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`. |
 | Protocol hash | `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. <venv>/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0). |
-| Git | `main` tracks `origin/main`; HEAD `8b8dfb91` (2026-12-20T11:58:38Z) is a controller-bookkeeping commit touching only `research_state/agent_handoff.md` (12 insertions, 12 deletions), advancing from `2a755e0a`. `git diff ea225091 HEAD -- . ':!research_state/agent_handoff.md' ':!research_state/workflow_run_diagnostics.jsonl'` is empty; protected-file diff is empty; `data/` is absent; working tree was clean at verification start, with only this handoff refresh uncommitted. |
+| Git | `main` tracks `origin/main`; HEAD `4a51e33d` (2026-12-20T12:00:07Z) is a controller-bookkeeping commit touching only `research_state/agent_handoff.md` (12 insertions, 12 deletions), advancing from `8b8dfb91`. `git diff ea225091 HEAD -- . ':!research_state/agent_handoff.md' ':!research_state/workflow_run_diagnostics.jsonl'` is empty; protected-file diff is empty; `data/` is absent; working tree was clean at verification start, with only this handoff refresh uncommitted. |
 | Holdout guard (observed) | Five variants re-run this session with real exit codes: no args EXIT:2; unrecognized flag EXIT:2; `--execute-holdout` without hash EXIT:2; `--execute-holdout --protocol-hash deadbeef` EXIT:2; good hash + missing `data/` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed). |
 | Venv | `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional (Python 3.12.3; numpy 2.5.5, pytest 9.2.0, pandas 3.1.2). No rebuild needed. |
 | Tests | `PYTHONPATH=. <venv>/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> **19 passed EXIT:0**; logs `/home/runner/work/_temp/kilo-tmp/reverify_out/tests_8b8dfb91.log`. |
