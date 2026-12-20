@@ -1,6 +1,6 @@
 # Research handoff — Markov process validation cycle
 
-**Current verified state (2026-12-20T17:50:58Z, HEAD `8f6d5f64`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh written in place at HEAD `8f6d5f64`, advancing from `67cf1e44`): `NO_NEW_INFORMATION`.**
+**Current verified state (2026-12-20T17:53:51Z, HEAD `982e2045`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh written in place at HEAD `982e2045`, advancing from `8f6d5f64`): `NO_NEW_INFORMATION`.**
 
 This session's stop-respecting re-verification at HEAD `67cf1e44` (2026-12-20T17:04:27Z; controller-bookkeeping commit touching only `research_state/agent_handoff.md`, 10 insertions/10 deletions, advancing from `2733775e`) returned identical results: reason/protocol hashes match, five guard refusals EXIT:2/EXIT:1 as expected, 19 tests passed EXIT:0, protected files unchanged, `data/` absent, research-content diff empty vs `ea225091`. Logs are `guard_noargs.log`, `guard_badflag.log`, `guard_no_hash.log`, `guard_bad_hash.log`, `guard_good_hash_no_data.log`, and `tests.log` in `/home/runner/work/_temp/kilo-tmp/reverify_out/`.
 
@@ -20,20 +20,20 @@ It is complete as a stop-respecting re-verification. The prior session re-verifi
 
 The research decision is recorded in `research/final_decision_report.md` and `AGENT_STOP`: the validation-only cycle is complete; H1–H5 groundwork for C1/HMM and C2/HOM (1h BTCUSDT) was evaluated with forecast validation, economic dry-run, and robustness checks (period Q1/Q2, ETHUSDT asset, negative controls). Evidence does not support a net-after-cost predictive edge: the economic dry-run produced zero trades (forecast means well below cost thresholds); C2/HOM shows weak/negative signal vs white noise on CRPS and no log-score edge vs white noise; C1/HMM log-score edge is not consistently robust (no significant edge vs EWMA on log score; EWMA better on CRPS; period/asset instability); negative controls confirm limited/fragile skill. Decision: RESEARCH_MORE only with materially different model families/state representations or cost/decision assumptions; the locked holdout was not executed and is not authorized in-session.
 
-## Verification evidence (current refresh at 2026-12-20T17:50:58Z, HEAD `8f6d5f64`)
+## Verification evidence (current refresh at 2026-12-20T17:53:51Z, HEAD `982e2045`)
 
 | Check | Result |
 | --- | --- |
 | `AGENT_STOP` | Present. Reason-text sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`; whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`. |
 | Protocol hash | `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. <venv>/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0). |
-| Git | `main` tracks `origin/main`; HEAD `8f6d5f64` (2026-12-20T17:05:46Z) is a controller-bookkeeping commit touching only `research_state/agent_handoff.md` (4 insertions, 4 deletions), advancing from `67cf1e44`. `git diff ea225091 HEAD -- . ':!research_state/agent_handoff.md' ':!research_state/workflow_run_diagnostics.jsonl'` is empty; protected-file diff is empty; `data/` is absent; working tree clean at verification start, with this handoff refresh written in place at HEAD `8f6d5f64`. |
+| Git | `main` tracks `origin/main`; HEAD `982e2045` is a controller-bookkeeping commit touching only `research_state/agent_handoff.md` (8 insertions, 8 deletions), advancing from `8f6d5f64`. `git diff ea225091 HEAD -- . ':!research_state/agent_handoff.md' ':!research_state/workflow_run_diagnostics.jsonl'` is empty; protected-file diff is empty; `data/` is absent; working tree clean at verification start, with this handoff refresh written in place at HEAD `982e2045`. |
 | Holdout guard (observed) | Five variants re-run this session with real exit codes: no args EXIT:2; unrecognized flag EXIT:2; `--execute-holdout` without hash EXIT:2; `--execute-holdout --protocol-hash deadbeef` EXIT:2; good hash + missing `data/` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed). Logs `guard_noargs.log` ... `guard_good_hash_no_data.log`. |
 | Venv | `/home/runner/work/_temp/kilo-tmp/qmp-venv` present and functional (Python 3.12.3). All checks re-run with this venv and passed. |
 | Tests | `PYTHONPATH=. <venv>/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> **19 passed EXIT:0**; log `/home/runner/work/_temp/kilo-tmp/reverify_out/tests.log`. |
 | Key artifacts | Present: `AGENT_STOP`, `research/final_decision_report.md`, `research/forecasts/cross_family_validation_comparison.md`, `src/holdout_runner.py`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/holdout_evaluation_manifest_template.json`, `research_state/prompt_evolution.md`. |
 | Prompt-evolution ledger | `research_state/prompt_evolution.md` -- PE-001 and PE-002 pending human review; none accepted. |
 | Protected diff / data / env | `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged vs `ea225091`; `data/` absent; scratch venv present/functional. |
-| Verification summary | All checks pass at HEAD `8f6d5f64` (2026-12-20T17:50:58Z). NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits, no commits/pushes. |
+| Verification summary | All checks pass at HEAD `982e2045` (2026-12-20T17:53:51Z). NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits, no commits/pushes. |
 
 ## Holdout enforcement
 
@@ -42,7 +42,7 @@ Protocol hash unchanged; default refusal plus required `--execute-holdout` and m
 ## Initial task message for the next agent (copy-paste ready)
 
 > **Your task — re-verify before doing anything else.**
-> Current HEAD at the time of writing is `8f6d5f64` at 2026-12-20T17:50:58Z (controller-bookkeeping; only `research_state/agent_handoff.md`, advancing from `67cf1e44`). The durable task above is complete / `NO_NEW_INFORMATION` as of this refresh. Controller commits may land before you act, so recheck HEAD and the working tree immediately before doing anything else.
+> Current HEAD at the time of writing is `982e2045` at 2026-12-20T17:53:51Z (controller-bookkeeping; only `research_state/agent_handoff.md`, advancing from `8f6d5f64`). The durable task above is complete / `NO_NEW_INFORMATION` as of this refresh. Controller commits may land before you act, so recheck HEAD and the working tree immediately before doing anything else.
 >
 > 1. Confirm `AGENT_STOP` still exists and its reason sha256 is still `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`). If it is gone or changed, stop and report; do not resume autonomous research without explicit authorization.
 > 2. Read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and this handoff; note HEAD (`origin/main`) and any working-tree changes. Treat this handoff refresh as controller-bookkeeping unless it contains a content change.
@@ -81,4 +81,4 @@ Earlier re-verifications since the research-cycle completion at `f054db10` inclu
 
 `research_state/prompt_evolution.md` holds PE-001 (quiescence rule for a persistent `AGENT_STOP`) and PE-002 (provision or classify runtime verification failures), both pending human review, none accepted. This refresh follows PE-001's quiescence rule: it updates the existing entry in place and appends no near-identical session entry, because only controller-bookkeeping HEADs have advanced and every substantive fact is unchanged. If `AGENT_STOP` is later removed with recorded authorization and a locked-holdout evaluation is authorized, a new checkpoint **must** be appended; a protocol-hash change must also produce a new entry.
 
-**Task status:** Complete as a stop-respecting re-verification. This session re-verified at HEAD `8f6d5f64` (2026-12-20T17:05:46Z commit; controller-bookkeeping commit touching only `research_state/agent_handoff.md`, advancing from `67cf1e44`) with identical results; this handoff refresh is written in place at HEAD `8f6d5f64` in the working tree (PE-001 quiescence: no near-identical session entry appended). The durable task above was completed 2026-12-19T23:09:41Z at HEAD `f054db10` and re-verified with identical results at many subsequent HEADs. **NO_NEW_INFORMATION.**
+**Task status:** Complete as a stop-respecting re-verification. This session re-verified at HEAD `982e2045` (controller-bookkeeping commit touching only `research_state/agent_handoff.md`, advancing from `8f6d5f64`) with identical results; this handoff refresh is written in place at HEAD `982e2045` in the working tree (PE-001 quiescence: no near-identical session entry appended). The durable task above was completed 2026-12-19T23:09:41Z at HEAD `f054db10` and re-verified with identical results at many subsequent HEADs. **NO_NEW_INFORMATION.**
