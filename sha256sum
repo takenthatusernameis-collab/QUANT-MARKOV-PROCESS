@@ -1,0 +1,1 @@
+---DIFF---> git diff ea225091 HEAD -- . ':!research_state/agent_handoff.md' ':!research_state/workflow_run_diagnostics.jsonl' && echo EMPTY_DIFF_OK && echo ---PROTOCOL_HASH--- research/specifications/holdout_evaluation_protocol.md
