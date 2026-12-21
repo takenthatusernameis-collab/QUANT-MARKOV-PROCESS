@@ -1,6 +1,6 @@
 # Research handoff — Markov process validation cycle
 
-**Current verified state (2026-12-21T06:25:29Z, HEAD `71fedb2e`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh written in place at HEAD `71fedb2e`, advancing from `4813cf1d`, which recorded the prior `f3ff80a6` refresh): `NO_NEW_INFORMATION`.**
+**Current verified state (2026-12-21T07:08:13Z, HEAD `191889b1`, branch `main` tracking `origin/main`, working tree clean at verification start; this refresh written in place at HEAD `191889b1`, advancing from `71fedb2e`, which recorded the prior `4813cf1d` refresh): `NO_NEW_INFORMATION`.**
 
 This session's stop-respecting re-verification at HEAD `45a3d971` (2026-12-21T03:21:00Z) returned identical results (`45a3d971` is the controller commit that recorded the prior `a857e24f` refresh and changed only this handoff): reason/protocol hashes match, five guard refusals EXIT:2/EXIT:1 as expected, 19 tests passed EXIT:0, protected files unchanged, `data/` absent, research-content diff empty vs `ea225091`. Logs are `/tmp/kilo_guard_noargs.log`, `/tmp/kilo_guard_badflag.log`, `/tmp/kilo_guard_no_hash.log`, `/tmp/kilo_guard_bad_hash.log`, `/tmp/kilo_guard_good_hash_no_data.log`, and `/tmp/kilo_tests.log` (outside the repo).
 
@@ -31,7 +31,7 @@ It is complete as a stop-respecting re-verification. The prior session re-verifi
 | Key artifacts | Present: `AGENT_STOP`, `research/final_decision_report.md`, `research/forecasts/cross_family_validation_comparison.md`, `src/holdout_runner.py`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/holdout_evaluation_manifest_template.json`, `research_state/prompt_evolution.md`. |
 | Prompt-evolution ledger | `research_state/prompt_evolution.md` -- PE-001 and PE-002 pending human review; none accepted. |
 | Protected diff / data / env | `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*` unchanged vs `ea225091`; `data/` absent; scratch venv present/functional. |
-| Verification summary | All checks pass at HEAD `71fedb2e` (2026-12-21T06:25:29Z); verification executed at `71fedb2e` (2026-12-21T06:25:29Z). NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits, no commits/pushes. |
+| Verification summary | All checks pass at HEAD `191889b1` (2026-12-21T07:08:13Z); verification executed at `191889b1` (2026-12-21T07:08:13Z). NO_NEW_INFORMATION. No autonomous research, no holdout execution/tuning, no protected-file edits, no commits/pushes. |
 
 ## Holdout enforcement
 
@@ -39,7 +39,7 @@ Protocol hash unchanged; default refusal plus required `--execute-holdout` and m
 
 ## Initial task message for the next agent (copy-paste ready)
 
-> Current HEAD at the time of writing is `71fedb2e` at 2026-12-21T06:25:29Z (controller-bookkeeping; only `research_state/agent_handoff.md`, advancing from `4813cf1d`, which recorded the prior `f3ff80a6` refresh). The durable task above is complete / `NO_NEW_INFORMATION` as of this refresh, recorded at HEAD `71fedb2e` (2026-12-21T06:25:29Z). This handoff carries an in-place refresh at `71fedb2e` with the same conclusion. This session re-verified at `71fedb2e` (2026-12-21T06:25:29Z): reason/protocol hashes match, five guard refusals EXIT:2/EXIT:1 as expected, 19 tests passed EXIT:0, protected files unchanged, `data/` absent, research-content diff vs `ea225091` empty; logs are `/tmp/kilo_guard_noargs.log`, `/tmp/kilo_guard_badflag.log`, `/tmp/kilo_guard_no_hash.log`, `/tmp/kilo_guard_bad_hash.log`, `/tmp/kilo_guard_good_hash_no_data.log`, and `/tmp/kilo_tests.log` (outside the repo). Controller commits may land before you act, so recheck HEAD and the working tree immediately before doing anything else.
+> Current HEAD at the time of writing is `191889b1` at 2026-12-21T07:08:13Z (controller-bookkeeping; only `research_state/agent_handoff.md`, advancing from `71fedb2e`, which recorded the prior `4813cf1d` refresh). The durable task above is complete / `NO_NEW_INFORMATION` as of this refresh, recorded at HEAD `191889b1` (2026-12-21T07:08:13Z). This handoff carries an in-place refresh at `191889b1` with the same conclusion. This session re-verified at `191889b1` (2026-12-21T07:08:13Z): reason/protocol hashes match, five guard refusals EXIT:2/EXIT:1 as expected, 19 tests passed EXIT:0, protected files unchanged, `data/` absent, research-content diff vs `ea225091` empty; logs are `/tmp/kilo_guard_noargs.log`, `/tmp/kilo_guard_badflag.log`, `/tmp/kilo_guard_no_hash.log`, `/tmp/kilo_guard_bad_hash.log`, `/tmp/kilo_guard_good_hash_no_data.log`, and `/tmp/kilo_tests.log` (outside the repo). Controller commits may land before you act, so recheck HEAD and the working tree immediately before doing anything else.
 >
 > **Bottom line:** the research cycle is complete — decision `RESEARCH_MORE` only with materially different model families/state representations or cost/decision assumptions; the locked holdout was not executed and is not authorized in-session; do not resume autonomous research while `AGENT_STOP` exists.
 >
