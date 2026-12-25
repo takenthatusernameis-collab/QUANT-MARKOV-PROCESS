@@ -1,4 +1,4 @@
-## Task status: COMPLETE — quiescence maintenance / NO_NEW_INFORMATION (re-verified at current HEAD `f95493d9`, 2026-12-25T23:42:47Z) — HEAD `f95493d9` (controller bookkeeping-only, "chore(kilo): checkpoint agent session"; diff `e2854456..f95493d9` changes only `research_state/agent_handoff.md`, and `ea225091..f95493d9` changes no source/test/protocol/guard/holdout-protocol file; verified research HEAD `ea225091`).
+## Task status: COMPLETE — quiescence maintenance / NO_NEW_INFORMATION (re-verified at current HEAD `f95493d9`, 2026-12-25T23:43:07Z) — HEAD `f95493d9` (controller bookkeeping-only, "chore(kilo): checkpoint agent session"; diff `e2854456..f95493d9` changes only `research_state/agent_handoff.md`, and `ea225091..f95493d9` changes no source/test/protocol/guard/holdout-protocol file; verified research HEAD `ea225091`).
 
 ### Repo hygiene note (not a research change; needs human/controller cleanup)
 
@@ -10,7 +10,7 @@ Controller checkpoints have swept junk output from earlier ad-hoc shell runs int
 - Final report: `research/final_decision_report.md` (2026-11-11; `DISCOVERY_AND_METHOD_DESIGN`, validation-only cycle closed). Evidence: validation economic dry-run zero trades; C2/HOM weak/negative vs white noise on CRPS and no log-score edge vs white noise; C1/HMM log-score edge not consistently robust vs EWMA (EWMA better on CRPS); period/asset instability; negative controls confirm limited/fragile skill.
 - `AGENT_STOP` is present (reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`, whole-file `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`) and blocks autonomous research/holdout execution in-session.
 
-### Verification at current HEAD `f95493d9` (2026-12-25T23:42:47Z)
+### Verification at current HEAD `f95493d9` (2026-12-25T23:43:07Z)
 
 venv `/home/runner/work/_temp/kilo-tmp/qmp-venv`, Python 3.12.3, present and functional (rebuilt from `requirements.txt` at 2026-12-25T19:35Z; rebuild only if missing/non-functional).
 - AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches (sha256 of the stripped text after `REASON: `; AGENT_STOP has no embedded hash); protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` EXIT:0 (`PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash`).
