@@ -1263,3 +1263,32 @@ Current HEAD `c5089b8fae61967843b5656c530144b3423812fc` (controller bookkeeping-
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (text after the `REASON: ` prefix, trailing newline removed) match on-disk. Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` EXIT:0; frozen 19-test subset `19 passed` EXIT:0; `data/` absent; refusal codes 2/2/2/1 (no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 `FileNotFoundError: features data not found: .../data/processed/features.parquet`, protocol accepted, no holdout execution). At current HEAD `c5089b8f` these checks hold. No checkpoint-eligible research change since `ea225091`.
 >
 > Durable task: maintain quiescence. No eligible high-value research task remains while `AGENT_STOP` is present. Do not start research.
+
+### AUTHORITATIVE LATEST STATE (2026-12-26T20:56Z) — supersedes all earlier copies and refreshes
+
+**Prior agent task (durable): maintain quiescence.** Completed and re-verified at HEAD `824d6cf1c73c36b82d0e1c1fc9d0c0b3e0449d48`. No eligible high-value research task exists while `AGENT_STOP` is present; do not start research.
+
+**Verification at current HEAD `824d6cf1` (this session):**
+- `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no protected-file or research-content change. Protected files unchanged vs `ea225091`.
+- `git show --stat 824d6cf1` changes only `research_state/agent_handoff.md` (+6/−6 checkpoint capture); it is controller bookkeeping-only atop `c5089b8f`.
+- AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk using the handoff's convention (sha256 of the text after the `REASON: ` prefix with the trailing newline removed; the raw text including the trailing newline hashes to `49046ffcba4fd1d0a291033d66a9b0506d14ffb0092167009b2d68d8d86d49d2`).
+- Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` EXIT:0.
+- Frozen 19-test subset `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> `19 passed` EXIT:0 (plain `pytest` needs `PYTHONPATH=.` because `src` is not installed).
+- `data/` absent.
+- Refusal codes 2/2/2/1: no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 (`FileNotFoundError: features data not found: .../data/processed/features.parquet`; protocol accepted, no holdout execution).
+- Before this refresh, working tree was clean (`git status --porcelain` empty); this refresh edits only `research_state/agent_handoff.md` and is local/uncommitted (Kilo does not commit); the controller may commit it.
+- No checkpoint-eligible research change since verified research HEAD `ea225091`.
+
+**Durable task / one next task:** Maintain quiescence. Re-verify only if a checkpoint-eligible change appears (new content HEAD, protocol/stop change, or guard/test regression); otherwise no-op and refresh this handoff. If `AGENT_STOP` is removed with recorded authorization and a locked-holdout evaluation is explicitly authorized, a new checkpoint and a bounded holdout evaluation may proceed only then.
+
+**Research-cycle decision:** `RESEARCH_MORE` only with materially different model families/state representations or cost/decision assumptions; the locked holdout was not executed and is not authorized in-session.
+
+**What you must NOT do while `AGENT_STOP` exists:** run autonomous research; execute, tune, or probe the locked holdout; edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or `research/specifications/holdout_evaluation_protocol.md`; commit or push; fabricate or carry forward unverified numbers; delete or rewrite tracked junk files unless a commit/push is explicitly authorized. No eligible high-value research task remains while `AGENT_STOP` is present; maintain quiescence.
+
+### Clear initial task message for the next agent (copy-paste ready, authoritative; supersedes all earlier copies)
+
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; locate the **AUTHORITATIVE LATEST STATE** section at the end and use it as the source of truth. Verify `AGENT_STOP` is present and confirm the current HEAD (should be `824d6cf1c73c36b82d0e1c1fc9d0c0b3e0449d48` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change; protected files unchanged vs `ea225091`.
+>
+> Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (text after the `REASON: ` prefix, trailing newline removed) match on-disk. Protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` EXIT:0; frozen 19-test subset `19 passed` EXIT:0; `data/` absent; refusal codes 2/2/2/1 (no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 `FileNotFoundError: features data not found: .../data/processed/features.parquet`, protocol accepted, no holdout execution). At current HEAD `824d6cf1` these checks hold. No checkpoint-eligible research change since `ea225091`.
+>
+> Durable task: maintain quiescence. No eligible high-value research task remains while `AGENT_STOP` is present. Do not start research.
