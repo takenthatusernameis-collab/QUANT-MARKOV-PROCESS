@@ -1,4 +1,4 @@
-## Task status: COMPLETE — quiescence maintenance / NO_NEW_INFORMATION (re-verified at current HEAD `17d94cab`, 2026-12-26T02:25Z) — HEAD `17d94cab` (controller bookkeeping-only; diff `ea225091..17d94cab` changes only `research_state/agent_handoff.md` (this refresh) plus `research_state/workflow_run_diagnostics.jsonl` and tracked junk `sha256sum`, with no source/test/protocol/guard/holdout-protocol file; verified research HEAD `ea225091`).
+## Task status: COMPLETE — quiescence maintenance / NO_NEW_INFORMATION (re-verified at current HEAD `511c5b7d`, 2026-12-26T02:26Z) — HEAD `511c5b7d` (controller bookkeeping-only; diff `ea225091..511c5b7d` changes only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`, with no source/test/protocol/guard/holdout-protocol file; verified research HEAD `ea225091`). AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; no checkpoint-eligible research change since `ea225091`. Refresh is local/uncommitted for the controller to commit.
 
 ### Repo hygiene note (not a research change; needs human/controller cleanup)
 
