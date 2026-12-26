@@ -1,6 +1,6 @@
 ### Session refresh (2026-12-26T23:03Z, this session)
 
-Current HEAD `1c9b0ffe15a73dd9a9273b070eacf62795a3ad61` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at this HEAD with all checks green:
+Current HEAD `dad959f5` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `dad959f5` with all checks green:
 
 - AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk (sha256 of the text after `REASON: ` with the trailing newline stripped).
 - Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `src.holdout_runner --print-protocol-hash` (EXIT:0).
@@ -12,11 +12,11 @@ No checkpoint-eligible research change since verified research HEAD `ea225091`. 
 
 ### Durable task (completed this session)
 
-"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." -- completed as a stop-respecting quiescence re-verification at HEAD `1c9b0ffe15a73dd9a9273b070eacf62795a3ad61`: all four checks green (above), no research content change since `ea225091`, and this handoff repaired (removed a trailing malformed `" filePath">` artifact, corrected stale HEAD `0c214018` to `1c9b0ffe`) and refreshed in place as NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push (Kilo must not commit/push; the controller does).
+"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." -- completed as a stop-respecting quiescence re-verification at HEAD `dad959f5` (superseding prior `1c9b0ffe`, also bookkeeping-only): all four checks green (above), no research content change since `ea225091`, and this handoff repaired/refreshed in place as NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push (Kilo must not commit/push; the controller does).
 
 ### Clear initial task message for the next agent (copy-paste ready)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `1c9b0ffe15a73dd9a9273b070eacf62795a3ad61` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `dad959f5` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks:
 > 1. AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (sha256 of the text after `REASON: ` with the trailing newline stripped) match on-disk.
