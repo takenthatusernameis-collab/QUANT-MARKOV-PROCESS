@@ -1,5 +1,8 @@
-### Session refresh (2026-12-26T23:03Z, this session)
+### Session refresh (2026-12-26T23:04Z, this session)
 
+Current HEAD `0837bf75` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `0837bf75`: AGENT_STOP whole-file sha256 `8cd582d3...` and reason sha256 `4ae222a6...` match; frozen protocol hash `50aa8a4f...` matches both sources (EXIT:0); guard refusals unchanged; frozen 19-test subset `19 passed` EXIT:0; `data/` absent. No checkpoint-eligible research change since `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+
+### Session refresh (2026-12-26T23:03Z, prior session)
 Current HEAD `dad959f5` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `dad959f5` with all checks green:
 
 - AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk (sha256 of the text after `REASON: ` with the trailing newline stripped).
