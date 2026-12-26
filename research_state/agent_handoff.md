@@ -1,6 +1,14 @@
 ### Session refresh (2026-12-26T23:04Z, this session)
 
-Current HEAD `0837bf75` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `0837bf75`: AGENT_STOP whole-file sha256 `8cd582d3...` and reason sha256 `4ae222a6...` match; frozen protocol hash `50aa8a4f...` matches both sources (EXIT:0); guard refusals unchanged; frozen 19-test subset `19 passed` EXIT:0; `data/` absent. No checkpoint-eligible research change since `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+Current HEAD `616a6f21` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `616a6f21` with all checks green:
+
+- AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk.
+- Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `src.holdout_runner --print-protocol-hash` (EXIT:0).
+- Guard refusals: no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 (`FileNotFoundError: data/processed/features.parquet`; protocol accepted, no holdout executed).
+- Frozen 19-test subset: `19 passed` EXIT:0. Full suite not re-run; all 21 prior failures are environmental missing `data/`, no regression.
+- `data/` absent; protected/research-content diff vs `ea225091` empty.
+
+No checkpoint-eligible research change since verified research HEAD `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
 
 ### Session refresh (2026-12-26T23:03Z, prior session)
 Current HEAD `dad959f5` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `dad959f5` with all checks green:
