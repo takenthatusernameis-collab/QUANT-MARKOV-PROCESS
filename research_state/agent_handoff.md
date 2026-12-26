@@ -163,6 +163,12 @@ Current HEAD `b0bc16ab1c911465ca1281311944dc51d88c8f7f` (controller bookkeeping-
 
 ### Clear initial task message for the next agent (copy-paste ready)
 
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `003a9d7d0267417d304f7467db12f000a9e3d20c` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
+
+> Durable task: maintain quiescence. AGENT_STOP present; no eligible high-value research task remains. Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+
+### Clear initial task message for the next agent (copy-paste ready)
+
 > At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `cfe43fb8d027818e6778824f68f9e57513659774` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091`: AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` match on-disk; protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` EXIT:0 (venv `/home/runner/work/_temp/kilo-tmp/qmp-venv`, Python 3.12.3); frozen 19-test subset `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> `19 passed`, EXIT:0; `data/` absent. No checkpoint-eligible research change since `ea225091`.
