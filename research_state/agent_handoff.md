@@ -976,3 +976,15 @@ Current HEAD `aedb1c9c` (controller bookkeeping-only atop `4749401b`): `git diff
 > Research-cycle decision: `RESEARCH_MORE` only with materially different model families/state representations or cost/decision assumptions; the locked holdout was not executed and is not authorized in-session.
 >
 > What you must NOT do while `AGENT_STOP` exists: run autonomous research; execute, tune, or probe the locked holdout; edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or `research/specifications/holdout_evaluation_protocol.md`; commit or push; fabricate or carry forward unverified numbers; delete or rewrite tracked junk files unless a commit/push is explicitly authorized. If `AGENT_STOP` is removed with recorded authorization and a locked-holdout evaluation is explicitly authorized, a new checkpoint and a bounded holdout evaluation may proceed only then. No eligible high-value research task remains while `AGENT_STOP` is present.
+
+### Session refresh (2026-12-26T19:02Z)
+
+Current HEAD `7b6ca97e40dbe28106e088cd9e1aca9ed8c3663b` (controller bookkeeping-only atop prior HEAD): `git diff --name-only ea225091..7b6ca97e` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change. AGENT_STOP present (whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk). No checkpoint-eligible research change since verified research HEAD `ea225091`; no re-verification required. Quiescence maintained. NO_NEW_INFORMATION.
+
+### Clear initial task message for the next agent (copy-paste ready)
+
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `7b6ca97e40dbe28106e088cd9e1aca9ed8c3663b` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
+>
+> Durable task: maintain quiescence. AGENT_STOP present; no checkpoint-eligible research change since `ea225091`. Do not start research. No eligible high-value research task remains while `AGENT_STOP` is present.
+>
+> What you must NOT do while `AGENT_STOP` exists: run autonomous research; execute, tune, or probe the locked holdout; edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or `research/specifications/holdout_evaluation_protocol.md`; commit or push; fabricate or carry forward unverified numbers; delete or rewrite tracked junk files unless a commit/push is explicitly authorized.
