@@ -1,3 +1,16 @@
+### Session refresh (2026-12-27T00:45Z, this session)
+
+Current HEAD `3c44291e` (controller bookkeeping-only; `git show --stat HEAD` lists only `research_state/agent_handoff.md`; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean apart from this handoff refresh). Re-verified this session at HEAD `3c44291e` with all checks green:
+
+- AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (sha256 of the text after `REASON: ` with the trailing newline stripped) matches on-disk.
+- Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. <venv>/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
+- Guard refusals: no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 (`FileNotFoundError: data/processed/features.parquet`; protocol accepted, no holdout executed).
+- Frozen 19-test subset: `19 passed` EXIT:0. Full suite: `124 passed, 21 failed` EXIT:1; all 21 failures are environmental missing `data/` (15 `FileNotFoundError: data/processed/features.parquet`; 6 `tests/test_data_ingestion.py` failures because `data/raw/manifest.json`, raw parquet, or `features.parquet` is absent), no code/test/protocol regression.
+- `data/` absent; committed research-content diff vs `ea225091` empty (only this handoff refresh is uncommitted).
+- Environment note: the prior `/home/runner/work/_temp/kilo-tmp/qmp-venv` no longer existed; recreated `/tmp/qmp-venv` from `requirements.txt` and ran all checks there (all green). No credentials read, stored, or used.
+
+No checkpoint-eligible research change since verified research HEAD `ea225091`. Quiescence maintained. NO_NEW_INFORMATION. The durable task below remains completed; this is a fresh stop-respecting re-verification at `3c44291e` (supersedes `08ff6504`).
+
 ### Session refresh (2026-12-27T00:44Z, this session)
 
 Current HEAD `08ff6504` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `08ff6504` with all checks green:
@@ -164,28 +177,28 @@ No checkpoint-eligible research change since verified research HEAD `ea225091`. 
 
 ### Durable task (completed this session)
 
-"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." -- completed as a stop-respecting quiescence re-verification, most recently at HEAD `08ff6504` (controller bookkeeping-only; supersedes prior `16e0d0bb`, also bookkeeping-only): all checks green (see session refresh above), no research content change since `ea225091`, and this handoff refreshed in place as NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
+"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." -- completed as a stop-respecting quiescence re-verification at HEAD `3c44291e` (controller bookkeeping-only; supersedes prior `08ff6504`, also bookkeeping-only): all checks green (see session refresh above), no research content change since `ea225091`, and this handoff refreshed in place as NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
 
-### Clear initial task message for the next agent (copy-paste ready; re-validated at HEAD `08ff6504`)
+### Clear initial task message for the next agent (copy-paste ready; re-validated at HEAD `3c44291e`)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `a113bcd0` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (should be `3c44291e` or any later controller-bookkeeping commit with no research content). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks:
 > 1. AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (sha256 of the text after `REASON: ` with the trailing newline stripped) match on-disk.
-> 2. Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (both EXIT:0).
+> 2. Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` via `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. <venv>/bin/python -m src.holdout_runner --print-protocol-hash` (both EXIT:0). The old `/home/runner/work/_temp/kilo-tmp/qmp-venv` may be gone; if so, `python3 -m venv /tmp/qmp-venv && /tmp/qmp-venv/bin/pip install -r requirements.txt`.
 > 3. Guard refusals: no flags EXIT:2; bad protocol hash with `--execute-holdout` EXIT:2; good protocol hash without `--execute-holdout` EXIT:2; good protocol hash with `--execute-holdout` EXIT:1 (`FileNotFoundError: data/processed/features.parquet`; protocol accepted, no holdout executed).
-> 4. Frozen 19-test subset: `PYTHONPATH=. /home/runner/work/_temp/kilo-tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> `19 passed` EXIT:0. Full suite (optional): `124 passed, 21 failed` EXIT:1, all 21 missing `data/` (environmental, not a gate).
+> 4. Frozen 19-test subset: `PYTHONPATH=. <venv>/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q` -> `19 passed` EXIT:0. Full suite (optional): `124 passed, 21 failed` EXIT:1, all 21 missing `data/` (15 `FileNotFoundError: data/processed/features.parquet` plus 6 `tests/test_data_ingestion.py` failures on absent `data/raw/manifest.json`/raw parquet/`features.parquet`; environmental, not a gate).
 > Also confirm `data/` is absent and the protected/research-content diff vs `ea225091` is empty. No checkpoint-eligible research change since `ea225091`.
 >
 > Durable task: maintain quiescence. AGENT_STOP present; no eligible high-value research task remains. Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
 
 ### One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `08ff6504`; re-run the four checks above; update this handoff in place as NO_NEW_INFORMATION if identical). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `3c44291e`; re-run the four checks above; update this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if the prior venv is absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ### Notes / environment
 
 - `research_state/agent_handoff.md` is controller-maintained bookkeeping; Kilo may refresh it in place but must not commit/push.
-- Root contains tracked junk redirect artifacts and two hash-named empty files (prior handoff note); the controller should clean them. No impact on verification.
+- Root contains tracked junk redirect artifacts (`a`–`d`, `o*`, `out*`, `r*`, `t`, `tmpout`, `test.out`, `sha256sum`) and hash-named empty files from prior verification; the controller should clean them. No impact on verification.
 - `data/` is gitignored and absent; full-suite failures are environmental, not regressions.
 - No credentials are read, stored, or used.
