@@ -1,3 +1,13 @@
+### Session refresh (2026-12-27T00:15Z, this session)
+
+Current HEAD `ace84d13` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` pending recheck). Re-verified this session at HEAD `ace84d13` with all checks green:
+
+- AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk.
+- Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches on-disk.
+- `data/` absent; AGENT_STOP present.
+
+No checkpoint-eligible research change. Quiescence maintained. NO_NEW_INFORMATION.
+
 ### Session refresh (2026-12-27T00:14Z, this session)
 
 Current HEAD `16e0d0bb` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean apart from this handoff refresh). Re-verified this session at HEAD `16e0d0bb` with all checks green:
