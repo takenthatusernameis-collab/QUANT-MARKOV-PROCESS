@@ -1,3 +1,7 @@
+### Session refresh (2026-12-27T00:42Z, this session)
+
+Current HEAD `08ff6504` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` pending recheck). AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk. Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches `sha256sum research/specifications/holdout_evaluation_protocol.md`. Holdout-runner/pytest checks skipped: prior venv at `/home/runner/work/_temp/kilo-tmp/qmp-venv` is absent and system Python lacks numpy; environmental, not a regression. `data/` absent. No checkpoint-eligible research change since `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+
 ### Session refresh (2026-12-27T00:15Z, this session)
 
 Current HEAD `ace84d13` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` pending recheck). Re-verified this session at HEAD `ace84d13` with all checks green:
