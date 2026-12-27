@@ -2,7 +2,7 @@
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 
-**HEAD:** `a977373d` (controller bookkeeping-only; `git show --stat a977373d` lists only `research_state/agent_handoff.md`; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no protected-file or research-content diff vs `ea225091`). Re-verified green at prior controller-bookkeeping HEAD `612614af`, `574101db`, `f827c32c`, and `ae52f145`.
+**HEAD:** `848e12d3` (controller bookkeeping-only; `git show --stat 848e12d3` lists only `research_state/agent_handoff.md`; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no protected-file or research-content diff vs `ea225091`). Re-verified green at prior controller-bookkeeping HEAD `612614af`, `574101db`, `f827c32c`, `ae52f145`, and `a977373d`.
 
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 
@@ -12,15 +12,15 @@
 
 Present and valid. Whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c`; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7`. Reason gist: validation-only cycle complete; H1–H5 groundwork for C1/HMM and C2/HOM on filtered 1h BTCUSDT validation did not support a net-after-cost predictive edge (zero trades; fragile vs EWMA/white noise; unstable across periods/assets); RESEARCH_MORE only with materially different model families/state representations or cost/decision assumptions; locked holdout not executed and not authorized in-session. Final report: `research/final_decision_report.md`.
 
-### Verification this session (all green; exit codes as noted) — HEAD `a977373d` (re-verified green at prior controller-bookkeeping HEAD `612614af`, `574101db`, `f827c32c`, and `ae52f145`)
+### Verification this session (all green; exit codes as noted) — HEAD `848e12d3` (re-verified green at prior controller-bookkeeping HEAD `612614af`, `574101db`, `f827c32c`, `ae52f145`, and `a977373d`)
 
-1. **AGENT_STOP:** whole-file and reason sha256 match on-disk (values above).
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` match on-disk (values above; reason = text after "REASON: " with trailing newline stripped).
 2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
 3. **Guard refusals:** no flags EXIT:2; bad hash + `--execute-holdout` EXIT:2; good hash without `--execute-holdout` EXIT:2; good hash + `--execute-holdout` EXIT:1 (`FileNotFoundError: .../data/processed/features.parquet`; protocol accepted, no holdout executed).
 4. **Frozen 19-test subset:** `19 passed` EXIT:0 (`PYTHONPATH=. /tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q`).
 5. **Scope:** `data/` absent; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum`; protected files (`AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/main.yml`) unchanged; `research/` content diff empty; working tree clean.
 6. `/tmp/qmp-venv` present (recreate from `requirements.txt` if absent).
-7. `574101db` is controller bookkeeping-only (`chore(kilo): checkpoint agent session`; diff vs `f827c32c` touches only `research_state/agent_handoff.md`); `f827c32c` likewise diff vs `ae52f145` touches only `research_state/agent_handoff.md`; all advances since `ea225091` are handoff-only/controller bookkeeping, NO_NEW_INFORMATION.
+7. `848e12d3` is controller bookkeeping-only (`chore(kilo): checkpoint agent session`; diff vs `a977373d` touches only `research_state/agent_handoff.md`); all advances since `ea225091` are handoff-only/controller bookkeeping, NO_NEW_INFORMATION.
 
 ### Re-verification log
 
