@@ -2,7 +2,7 @@
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 
-**HEAD:** `f263698c` (controller bookkeeping-only; diff vs `ea225091` is bookkeeping only).
+**HEAD:** `3f2fdf5a` (controller bookkeeping-only; diff vs `ea225091` is bookkeeping only).
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 **Working tree:** clean; only this handoff refresh and `workflow_run_diagnostics.jsonl` / `sha256sum` differ vs `ea225091` (no other changes).
 
@@ -18,11 +18,11 @@
 
 ### Durable task (completed this session)
 
-"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." — completed as a stop-respecting quiescence re-verification at HEAD `f263698c` (controller bookkeeping-only, edits only this handoff): all four checks green (AGENT_STOP hash `8cd582d3...`, frozen protocol hash `50aa8a4f...`, guard refusals EXIT:2/2/2/1 with `FileNotFoundError` on absent `data/processed/features.parquet`, frozen 19-test subset 19 passed EXIT:0), no research content change since `ea225091`, handoff refreshed in place, and a clear initial task message written for the next agent. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
+"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." — completed as a stop-respecting quiescence re-verification at HEAD `3f2fdf5a` (controller bookkeeping-only, edits only this handoff): all four checks green (AGENT_STOP hash `8cd582d3...`, frozen protocol hash `50aa8a4f...`, guard refusals EXIT:2/2/2/1 with `FileNotFoundError` on absent `data/processed/features.parquet`, frozen 19-test subset 19 passed EXIT:0), no research content change since `ea225091`, handoff refreshed in place, and a clear initial task message written for the next agent. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
 
 ### Clear initial task message for the next agent (copy-paste ready)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `f263698c`; any later controller-bookkeeping commit with no research content is acceptable). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `3f2fdf5a`; any later controller-bookkeeping commit with no research content is acceptable). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks: AGENT_STOP hashes, frozen protocol hash, guard refusals, frozen 19-test subset; confirm `data/` absent and protected/research-content diff vs `ea225091` empty. No checkpoint-eligible research change since `ea225091`.
 >
@@ -30,7 +30,7 @@
 
 ### One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `f263698c`; re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `3f2fdf5a`; re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ### Research state (context)
 
@@ -63,5 +63,5 @@ test -d data && echo EXISTS || echo absent
 ### History (compact)
 
 - Research content frozen at `ea225091`; all later commits are controller bookkeeping (`chore(kilo): checkpoint agent session`) or this handoff refresh.
-- Recent controller-bookkeeping HEADs include `4124960c`, `e130b7ac`, `40f9a9e1`, `1c69d7a9`, `ba7b90f2`, `c62d2f2d`, `079153a5`, `df617a27`, `79941fe4`, `299a0865`, `c8e96d79`, `497f97d3`, `1e68473f`, `e3bd17eb`, `08fc6f2f`, `92eb1e89`, `50553ea0`, `c93a2763`, `c59e1663`, `d774af15`, `9e76a137`, `b6f185d7`, `514463a1`, `674046af`, `34b39725`, `2e935898`, `b2781250`, `a25917e7`, `293a8da9`, `23fcd8a1`, `2b133bf5`, `f263698c`; each re-verified the same four checks green with no research-content change.
+- Recent controller-bookkeeping HEADs include `4124960c`, `e130b7ac`, `40f9a9e1`, `1c69d7a9`, `ba7b90f2`, `c62d2f2d`, `079153a5`, `df617a27`, `79941fe4`, `299a0865`, `c8e96d79`, `497f97d3`, `1e68473f`, `e3bd17eb`, `08fc6f2f`, `92eb1e89`, `50553ea0`, `c93a2763`, `c59e1663`, `d774af15`, `9e76a137`, `b6f185d7`, `514463a1`, `674046af`, `34b39725`, `2e935898`, `b2781250`, `a25917e7`, `293a8da9`, `23fcd8a1`, `2b133bf5`, `f263698c`, `3f2fdf5a`; each re-verified the same four checks green with no research-content change.
 - Earlier handoff sections (1511 lines of accumulated quick-references) are superseded by this concise current state.
