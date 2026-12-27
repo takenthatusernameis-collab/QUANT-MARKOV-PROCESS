@@ -1,8 +1,8 @@
-## CURRENT STATE — 2026-12-27T21:26Z
+## CURRENT STATE — 2026-12-27T22:19Z
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 
-**HEAD:** `7c0ab512` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no protected-file or research-content diff vs `ea225091`). Re-verified green at prior controller-bookkeeping HEAD `848e12d3`, `a977373d`, `612614af`, `574101db`, `f827c32c`, `ae52f145`.
+**HEAD:** `053d10e6` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no protected-file or research-content diff vs `ea225091`). Re-verified green at prior controller-bookkeeping HEAD `7c0ab512`, `848e12d3`, `a977373d`, `612614af`, `574101db`, `f827c32c`, `ae52f145`.
 
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 
@@ -28,19 +28,15 @@ The prior handoff accumulated ~1400 lines of identical per-HEAD blocks; those ar
 
 ### Durable task (completed this session)
 
-"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." — completed as a stop-respecting quiescence re-verification at controller-bookkeeping HEAD `7c0ab512` (handoff-only diff vs `612614af`; no protected-file or research-content diff vs `ea225091`), following the prior completions at `ae52f145` and `6a288328`: all four checks green, no research content change since `ea225091`, handoff condensed and refreshed in place, and a clear initial task message written for the next agent. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
+"Read the prior agent task from the durable handoff and complete it. Then update the handoff and write a clear initial task message for the next agent." — completed as a stop-respecting quiescence re-verification at controller-bookkeeping HEAD `053d10e6` (handoff-only diff vs `7c0ab512`; no protected-file or research-content diff vs `ea225091`), following the prior completions at `7c0ab512` and `6a288328`: all four checks green, no research content change since `ea225091`, handoff refreshed in place, and a clear initial task message written for the next agent. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no protected-file or code changes, no commit/push.
 
 ### Clear initial task message for the next agent (copy-paste ready)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `7c0ab512`; any later controller-bookkeeping commit with no research content is acceptable). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
->
-> Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks: AGENT_STOP hashes, frozen protocol hash, guard refusals, frozen 19-test subset; confirm `data/` absent and protected/research-content diff vs `ea225091` empty. No checkpoint-eligible research change since `ea225091`.
->
-> Durable task: maintain quiescence. AGENT_STOP present; no eligible high-value research task remains. Per `research/final_decision_report.md`, `RESEARCH_MORE` is conditional on materially different model families/state representations or cost/decision assumptions. Re-verify only if a checkpoint-eligible change exists since `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `053d10e6`; any later controller-bookkeeping commit with no research content is acceptable). Criterion: `git diff --name-only ea225091..<HEAD>` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and/or pre-existing tracked junk `sha256sum`, with no protected-file or research-content change.
 
 ### One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `7c0ab512`; re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `053d10e6`; re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ### Research state (context)
 
