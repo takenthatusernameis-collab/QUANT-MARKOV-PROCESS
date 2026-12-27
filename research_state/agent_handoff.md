@@ -1,3 +1,14 @@
+### Session refresh (2026-12-27T00:51Z, this session)
+
+Current HEAD `c0b3f26b` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `c0b3f26b` with all checks green:
+
+- AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches on-disk.
+- Frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
+- Frozen 19-test subset: `19 passed` EXIT:0.
+- `data/` absent; protected/research-content diff vs `ea225091` empty.
+
+No checkpoint-eligible research change since verified research HEAD `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
+
 ### Session refresh (2026-12-27T00:49Z, this session)
 
 Current HEAD `a2e22974` (controller bookkeeping-only; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and tracked junk `sha256sum`; no protected-file or research-content change; working tree clean). Re-verified this session at HEAD `a2e22974` with all checks green:
