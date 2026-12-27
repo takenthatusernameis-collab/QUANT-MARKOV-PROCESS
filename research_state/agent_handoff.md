@@ -1022,3 +1022,7 @@ All four checks re-run live this session (2026-12-27T18:18Z) green — AGENT_STO
 ### One next task for the next agent
 
 Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `26bf113d`; re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical). Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+
+### Current HEAD re-verification at `4c5cecb9`
+
+All four checks re-run live this session (2026-12-27T18:19Z) green — AGENT_STOP hashes match on-disk; frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches via `--print-protocol-hash` (EXIT:0); guard cases no-flags/bad-hash/good-hash-no-execute EXIT:2, good-hash+execute EXIT:1 FileNotFoundError; frozen 19-test subset `19 passed` EXIT:0; `data/` absent; protected/research-content diff vs `ea225091` empty. `4c5cecb9` controller bookkeeping-only; handoff-only advance, NO_NEW_INFORMATION. `/tmp/qmp-venv` present.
