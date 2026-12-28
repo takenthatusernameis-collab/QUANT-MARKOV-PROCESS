@@ -2,7 +2,7 @@
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 
-**HEAD:** `4e060a0d` (controller bookkeeping-only; latest commit handoff-only atop `4e04a4b4`). Re-verified green at this HEAD.
+**HEAD:** `ff93384f` (controller bookkeeping-only; latest commit handoff-only atop `4e060a0d`). Re-verified green at this HEAD.
 
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 
