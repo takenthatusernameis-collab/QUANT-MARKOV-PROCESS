@@ -1,6 +1,6 @@
 # Agent handoff — Quant Markov Process
 
-## FINAL AUTHORITATIVE STATE — 2026-12-28T12:55Z (HEAD `6c18acc7`)
+## FINAL AUTHORITATIVE STATE — 2026-12-28T13:00Z (HEAD `63ffd482`)
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 **HEAD:** `6c18acc7` (controller bookkeeping-only, handoff-only, 1 file +23/-0, atop `9ffeb1f9`→`a449323e`→`7a677b4e`→`cf010d35`→`c4ad1436`→`c3475557`→`b972f16d`→...; full chain recoverable from `git log ea225091..HEAD`). Any later controller-bookkeeping commit with no research content is acceptable.
