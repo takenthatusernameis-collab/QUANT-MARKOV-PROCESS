@@ -1,8 +1,8 @@
 # Agent handoff — Quant Markov Process
 
-## FINAL AUTHORITATIVE STATE — 2026-12-28T13:55Z (HEAD `24edc966`)
+## FINAL AUTHORITATIVE STATE — 2026-12-28T14:00Z (HEAD `9f9ced2c`)
 
-Re-verification this session at HEAD `24edc966` (controller bookkeeping-only atop `19db0938`→`63ffd482`→`9ffeb1f9`): AGENT_STOP sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches; frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash`; guard refusals all EXIT:2/2/2/1 as specified; 19-test subset 19 passed; `data/` absent; protected/research-content diff vs `ea225091` empty (only handoff, diagnostics, junk `sha256sum`); working tree clean at start. NO_NEW_INFORMATION.
+Re-verification this session at HEAD `9f9ced2c` (controller bookkeeping-only atop `24edc966`→`19db0938`→...): AGENT_STOP sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches; frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash`; guard refusals all EXIT:2/2/2/1 as specified; 19-test subset 19 passed; `data/` absent; protected/research-content diff vs `ea225091` empty (only handoff, diagnostics, junk `sha256sum`); working tree clean at start. NO_NEW_INFORMATION.
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 **HEAD:** `24edc966` (controller bookkeeping-only, handoff-only, 1 file +0/-0 atop `19db0938`→`9ffeb1f9`→...; full chain recoverable from `git log ea225091..HEAD`). Any later controller-bookkeeping commit with no research content is acceptable.
