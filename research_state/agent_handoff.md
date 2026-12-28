@@ -9,7 +9,7 @@
 
 ### Re-verification at HEAD `4e9a016f` (this session; all green; exit codes as noted)
 
-Performed after controller-bookkeeping commit `4e9a016f` (handoff-only; parent `a32899de`); all four checks were re-run and are green at this HEAD. Earlier re-verification at `32f0dcc5` remains valid; no research content changed. Working tree clean at start.
+Performed after controller-bookkeeping commit `4e9a016f` (handoff-only; parent `a32899de`); all four checks were re-run and are green at this HEAD. This session re-confirmed: (1) AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` match on-disk; (2) frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both the file and `--print-protocol-hash`; (3) guard refusals all EXIT:2/2/2/1 as specified; (4) frozen 19-test subset `19 passed` EXIT:0. Earlier re-verification at `32f0dcc5` remains valid; no research content changed. Working tree clean at start.
 
 1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (952 chars / 954 bytes) match on-disk (recomputed independently).
 2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
