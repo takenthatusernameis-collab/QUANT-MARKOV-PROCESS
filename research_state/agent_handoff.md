@@ -2,8 +2,7 @@
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 
-**HEAD:** `343ec11f` (controller bookkeeping-only: handoff-only 2 insertions/2 deletions atop `ff93384f`, which collapsed the per-HEAD history). Re-verified green at this HEAD.
-
+**HEAD:** `568330ed` (controller bookkeeping-only: checkpoint commit atop `343ec11f`). Re-verified green at this HEAD.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 
 **Working tree:** clean before this handoff refresh (the controller commits it); after refresh the only pending change is `research_state/agent_handoff.md`. vs `ea225091` the diff is limited to `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`.
@@ -22,11 +21,11 @@ Present and valid. Whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc
 6. `/tmp/qmp-venv` present and functional (recreate from `requirements.txt` if absent).
 7. **Commit chain:** 1856 commits since `ea225091`, every one `chore(kilo): checkpoint agent session` or `chore: capture completed workflow run diagnostics`; no research-content commit. Recent tail (oldest → newest): ... `d139ab9c`, `578ed27c`, `9f5e7cba`, `61640e55`, `68699023`, `0f451b5a`, `a264d5d5`, `8c0987f9`, `ec1bbda7`, `f67a600c`, `af1d860a`, `070bfbd9`, `2923f7c9`, `712624ae`, `2f3ed553`, `bea210c4`, `53f1cefe`, `c6b1994e`, `32a5e6a5`, `eac9abf9`, `03cc9486`, `b7615555`, `7afac7b3`, `4bc2c289`, `ff93384f`, `7d714ee`, `343ec11f`.
 
-This thirty-third session re-verified the same four checks at controller-bookkeeping HEAD `343ec11f` (handoff-only 2+/2- atop `ff93384f`, which collapsed the per-HEAD history; `ff93384f` is itself handoff-only 7+/57- atop `7d714ee`, and `7d714ee` handoff-only 1+/1- atop `4e060a0d`): AGENT_STOP hashes match (`8cd582d3...af1c`, `4ae222a6...8294f7`, recomputed in-session with the trailing newline stripped for the reason hash), protocol hash `50aa8a4f...6062` matches both file and `--print-protocol-hash` EXIT:0, guard cases EXIT:2/2/2/1 as specified (case 4 exits 1 with `FileNotFoundError: features data not found`; holdout not executed), `19 passed` EXIT:0, `data/` absent, `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`, protected/research-content diff vs `ea225091` empty, working tree clean. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. This handoff refresh is left uncommitted for the controller to commit; it adds no research content.
+This thirty-fourth session re-verified the same four checks at controller-bookkeeping HEAD `568330ed` (checkpoint commit atop `343ec11f`): AGENT_STOP hashes match (`8cd582d3...af1c`, `4ae222a6...8294f7`, recomputed in-session with the trailing newline stripped for the reason hash), protocol hash `50aa8a4f...6062` matches both file and `--print-protocol-hash` EXIT:0, guard cases EXIT:2/2/2/1 as specified (case 4 exits 1 with `FileNotFoundError: features data not found`; holdout not executed), `19 passed` EXIT:0, `data/` absent, `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`, protected/research-content diff vs `ea225091` empty, working tree clean. NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. This handoff refresh is left uncommitted for the controller to commit; it adds no research content.
 
 ### Clear initial task message for the next agent (copy-paste ready)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `343ec11f`, controller bookkeeping-only; any later controller-bookkeeping commit with no research content is acceptable).
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `568330ed`, controller bookkeeping-only; any later controller-bookkeeping commit with no research content is acceptable).
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks: AGENT_STOP hashes, frozen protocol hash, guard refusals, frozen 19-test subset; confirm `data/` absent and protected/research-content diff vs `ea225091` empty. No checkpoint-eligible research change since `ea225091`.
 >
