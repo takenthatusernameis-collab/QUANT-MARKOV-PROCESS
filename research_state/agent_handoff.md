@@ -3,7 +3,7 @@
 ## FINAL AUTHORITATIVE STATE — 2026-12-28T16:59Z (re-verified at HEAD `f8d77154`, a controller bookkeeping-only checkpoint whose parent chain is recoverable from `git log ea225091..HEAD`; changes only `research_state/agent_handoff.md`, no research content; f8d77154 is the latest such checkpoint, 9 insertions/9 deletions in the handoff, committed 16:58:25Z): AGENT_STOP sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches; reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` matches; frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash`; guard refusals all EXIT:2/2/2/1 as specified; 19-test subset 19 passed; `data/` absent; protected/research-content diff vs `ea225091` empty (only handoff, diagnostics, junk `sha256sum`); working tree clean at start. NO_NEW_INFORMATION.
 
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `f8d77154`, 2026-12-28T16:59Z).
-**HEAD:** `f8d77154` (controller bookkeeping-only checkpoint; full chain recoverable from `git log ea225091..HEAD`). Any later controller-bookkeeping commit with no research content is acceptable.
+**HEAD:** `7d647280` (controller bookkeeping-only checkpoint; full chain recoverable from `git log ea225091..HEAD`). Any later controller-bookkeeping commit with no research content is acceptable.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 **Working tree:** clean at verification start. This handoff refresh (in place, uncommitted; only `research_state/agent_handoff.md` modified) adds no research content; it is left for the controller to commit.
 
