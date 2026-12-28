@@ -103,6 +103,17 @@ Per new controller-bookkeeping commit (`3b2a602e`, handoff-only) atop `855047d9`
 
 NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. This handoff refresh is left uncommitted for the controller to commit; it adds no research content.
 
+### Re-verification at controller-bookkeeping HEAD `60808829` (current, this session)
+
+Performed after a new controller-bookkeeping commit (`60808829`, handoff-only) atop `3b2a602e`; working tree clean at start. All checks re-run green at `60808829`:
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3...af1c` matches on-disk.
+2. **Frozen protocol hash:** `50aa8a4f...6062` matches both file and `--print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** no flags EXIT:2; bad hash + execute EXIT:2; good hash, no execute EXIT:2; good hash + execute EXIT:1 (`FileNotFoundError: features data not found`; holdout not executed).
+4. **Frozen 19-test subset:** `19 passed` EXIT:0.
+5. **Scope:** `data/` absent; protected/research-content diff vs `ea225091` empty; working tree clean.
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. This handoff refresh is left uncommitted for the controller to commit; it adds no research content.
+
 ### Clear initial task message for the next agent (copy-paste ready)
 
 > At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and confirm the current HEAD (currently `3b2a602e`, controller bookkeeping-only; any later controller-bookkeeping commit with no research content is acceptable).
