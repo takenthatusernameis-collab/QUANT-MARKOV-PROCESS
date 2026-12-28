@@ -74,3 +74,9 @@ test -d data && echo EXISTS || echo absent
 ## Historical note
 
 Earlier per-HEAD quick-references were accumulated across prior sessions; this concise state supersedes them. All per-HEAD bookkeeping history remains in `git log ea225091..HEAD` (only controller-bookkeeping commits; no research-content commit). No prior research content changed in this session.
+
+---
+
+## Re-verification refresh — 2026-12-28T17:05Z (this session)
+
+HEAD `9038d77a` (controller bookkeeping-only checkpoint; chain recoverable from `git log ea225091..HEAD`). All four checks green: AGENT_STOP sha256 `8cd582d3...` matches; protocol hash `50aa8a4f...` matches file and `--print-protocol-hash` (EXIT:0); guard refusals EXIT:2/2/2/1; 19-test subset 19 passed EXIT:0. `data/` absent; protected/research diff vs `ea225091` empty; working tree clean at start. NO_NEW_INFORMATION. Quiescence maintained. No research started, locked holdout not executed.
