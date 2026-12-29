@@ -1,9 +1,9 @@
 # Agent handoff — Quant Markov Process
 
-## FINAL AUTHORITATIVE STATE — 2026-12-29T07:34Z (re-verified at HEAD `4d4115ea`)
+## FINAL AUTHORITATIVE STATE — 2026-12-29T07:40Z (re-verified at HEAD `f5d05841`)
 
-**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `4d4115ea`, 2026-12-29T07:34Z).
-**HEAD:** `4d4115ea` (controller bookkeeping-only checkpoint; commits the 06:45Z handoff refresh; 1 file, 20 insertions/779 deletions; full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable).
+**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `f5d05841`, 2026-12-29T07:40Z).
+**HEAD:** `f5d05841` (controller bookkeeping-only checkpoint; commits the 07:34Z handoff refresh; full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable).
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization).
 **Working tree:** clean at verification start. The 06:45Z refresh (in place, uncommitted; only `research_state/agent_handoff.md` modified) consolidates prior per-HEAD quick references into the authoritative state below; it adds no research content and was committed by the controller as `4d4115ea` (bookkeeping-only). This further refresh, if any, would be uncommitted and is left for the controller to commit.
 `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated).
