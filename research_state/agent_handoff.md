@@ -491,3 +491,16 @@ All four checks re-run at `5b52b08c` (2026-12-30T15:08Z). HEAD advanced by contr
 4. **Frozen 19-test subset:** `19 passed in 1.42s` EXIT:0 (`PYTHONPATH=. /tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q`).
 
 NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `5b52b08c` at 2026-12-30T15:08Z. This handoff refresh is uncommitted for the controller to commit; the controller will checkpoint it as a new HEAD (parent `5b52b08c`), and any later controller-bookkeeping commit with no research content is acceptable.
+
+---
+
+## Re-verification at HEAD `b19154b2` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `b19154b2` (2026-12-30T15:12Z). HEAD advanced by controller bookkeeping only (`5b52b08c` -> `b19154b2`); no research content. AGENT_STOP present and valid; data/ absent; protected files unchanged.
+
+1. **AGENT_STOP:** sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` matches on-disk.
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches spec and `--print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** all four cases match (EXIT:2 / EXIT:2 / EXIT:2 / EXIT:1 with FileNotFoundError on data).
+4. **Frozen 19-test subset:** `19 passed in 1.34s` (EXIT:0).
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `b19154b2` at 2026-12-30T15:12Z. This handoff refresh is uncommitted for the controller to commit.
