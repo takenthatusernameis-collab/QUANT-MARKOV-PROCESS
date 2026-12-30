@@ -2,10 +2,10 @@
 
 ## CURRENT AUTHORITATIVE STATE — 2026-12-30T09:22Z (re-verified at HEAD `a33063d6`; supersedes all prior blocks)
 
-**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `a33063d6`, 2026-12-30T09:22Z).
-**HEAD:** `a33063d6` ("chore(kilo): checkpoint agent session"), parent `9beb16e7`; controller bookkeeping-only checkpoint. Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable.
+**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `4af15b65`, 2026-12-30T09:23Z).
+**HEAD:** `4af15b65` ("chore(kilo): checkpoint agent session"), parent `a33063d6`; controller bookkeeping-only checkpoint. Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization). The bookkeeping chain `ea225091..HEAD` contains only controller checkpoints/diagnostics/handoff-only commits; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no research-content commit after `ea225091`.
-**Working tree:** clean at verification start (09:16Z); this in-place refresh (uncommitted, only `research_state/agent_handoff.md` modified) adds no research content and is left for the controller to commit.
+**Working tree:** clean at verification start (09:23Z); this in-place refresh (uncommitted, only `research_state/agent_handoff.md` modified) adds no research content and is left for the controller to commit.
 **Environment:** `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated). Frozen 19-test subset passes.
 **Scope:** `data/` absent (so the locked holdout cannot execute and was not run); protected files `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/main.yml` unchanged (empty diff vs `ea225091`).
 
