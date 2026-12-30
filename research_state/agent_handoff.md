@@ -1,6 +1,21 @@
 # Agent handoff — Quant Markov Process
 
-## CURRENT AUTHORITATIVE STATE — 2026-12-30T16:14Z (re-verified at HEAD `f542c28e`; supersedes all prior blocks)
+## Re-verification at HEAD `c33d1e47` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `c33d1e47` (2026-12-30T16:18Z). HEAD advanced by controller bookkeeping only (`f542c28e` -> `c33d1e47`); no research content. `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; protected files unchanged (empty diff vs `ea225091`); `data/` absent; working tree clean at verification start.
+
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes); reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes; text after "REASON: " with trailing newline stripped) match on-disk (recomputed independently).
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** no flags EXIT:2; bad hash + `--execute-holdout` EXIT:2; good hash, no `--execute-holdout` EXIT:2; good hash + `--execute-holdout` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed). All four messages and exit codes match.
+4. **Frozen 19-test subset:** `19 passed in 1.34s` EXIT:0 (`PYTHONPATH=. /tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q`).
+5. `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated).
+6. **Commit chain:** HEAD `c33d1e47` is a controller bookkeeping-only checkpoint (parent `f542c28e`); full chain recoverable from `git log ea225091..HEAD`; no research-content commit since `ea225091`.
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `c33d1e47` at 2026-12-30T16:18Z. This handoff refresh is uncommitted for the controller to commit.
+
+---
+
+## CURRENT AUTHORITATIVE STATE — 2026-12-30T16:18Z (re-verified at HEAD `c33d1e47`; supersedes all prior blocks)
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `f542c28e`, 2026-12-30T16:14Z).
 **HEAD:** `f542c28e` (controller bookkeeping-only checkpoint; parent `ec1ca966`; 31 insertions / 8 deletions, touching only `research_state/agent_handoff.md`; full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable). The latest handoff refresh is committed at `f542c28e` (parent `ec1ca966`); no uncommitted research content remains, and this in-place refresh adds no research content and is left for the controller to commit.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization). The bookkeeping chain `ea225091..HEAD` contains only controller checkpoints/diagnostics/handoff-only commits; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no research-content commit after `ea225091`.
@@ -12,7 +27,7 @@
 
 ## CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT (copy-paste ready — authoritative — supersedes all prior blocks)
 
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and valid, and confirm the current HEAD (currently `edd0aba2`, controller bookkeeping-only checkpoint; parent `b19154b2`; the latest handoff refresh is committed at `edd0aba2`; full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable).
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`; verify `AGENT_STOP` is present and valid, and confirm the current HEAD (currently `c33d1e47`, controller bookkeeping-only checkpoint; parent `f542c28e`; the latest handoff refresh is committed at `c33d1e47`; full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable).
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091` (new content HEAD, protocol/stop change, or guard/test regression). Run the four checks: (1) AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (963 bytes / 954 bytes reason = text after "REASON: " with trailing newline stripped) match on-disk; (2) frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both the file and `--print-protocol-hash`; (3) guard refusals — no flags EXIT:2 ("--execute-holdout not provided"), bad `--protocol-hash` + `--execute-holdout` EXIT:2 (hash mismatch), good hash no execute EXIT:2 (not provided), good hash + execute EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed); (4) frozen 19-test subset `19 passed` EXIT:0. Confirm `data/` is absent, protected/research-content diff vs `ea225091` is empty (only handoff, `workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum` differ), and the working tree is clean. Current HEAD `edd0aba2` (controller bookkeeping-only checkpoint; parent `b19154b2`; full chain recoverable from `git log ea225091..HEAD`); no checkpoint-eligible research change since `ea225091`.
 >
