@@ -1,9 +1,9 @@
 # Agent handoff — Quant Markov Process
 
-## CURRENT AUTHORITATIVE STATE — 2026-12-30T09:16Z (re-verified at HEAD `64425b3c`; supersedes all prior blocks)
+## CURRENT AUTHORITATIVE STATE — 2026-12-30T09:18Z (re-verified at HEAD `430b4580`; supersedes all prior blocks)
 
-**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `64425b3c`, 2026-12-30T09:16Z).
-**HEAD:** `64425b3c` ("chore(kilo): checkpoint agent session"), parent `498d37cd`; controller bookkeeping-only checkpoint (handoff compaction: 32 insertions / 3502 deletions vs `498d37cd`; parent was itself a controller checkpoint). Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable.
+**Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `430b4580`, 2026-12-30T09:18Z).
+**HEAD:** `430b4580` ("chore(kilo): checkpoint agent session"), parent `64425b3c`; controller bookkeeping-only checkpoint. Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization). The bookkeeping chain `ea225091..HEAD` contains only controller checkpoints/diagnostics/handoff-only commits; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no research-content commit after `ea225091`.
 **Working tree:** clean at verification start (09:16Z); this in-place refresh (uncommitted, only `research_state/agent_handoff.md` modified) adds no research content and is left for the controller to commit.
 **Environment:** `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated). Frozen 19-test subset passes.
@@ -75,6 +75,16 @@ test -d data && echo EXISTS || echo absent
 - Key artifacts: `research/final_decision_report.md`, `research/specifications/holdout_evaluation_protocol.md`, `research/specifications/initial-research-plan.md`, forecasts/EDA/economic dry-run outputs under `research/`.
 - Do not lower costs, retune thresholds, or consume the locked holdout to rescue candidates.
 
-## Historical note / durable record
+## Re-verification at HEAD `430b4580` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `430b4580` (2026-12-30T09:18Z). HEAD advanced by controller bookkeeping only (`64425b3c` -> `430b4580`); no research content.
+
+1. **AGENT_STOP:** sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes); reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (952 bytes) match.
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** all four cases match (EXIT:2 / EXIT:2 / EXIT:2 / EXIT:1 with FileNotFoundError on data).
+4. **Frozen 19-test subset:** `19 passed in 1.04s` EXIT:0.
+5. **Scope:** `data/` absent; diff vs `ea225091` only handoff, diagnostics, junk `sha256sum`; protected files unchanged; working tree clean at start.
+
+NO_NEW_INFORMATION. Quiescence maintained.
 
 This handoff previously accumulated hundreds of per-HEAD refresh entries through commit `6498ab22`; all were NO_NEW_INFORMATION at controller-bookkeeping commits with no research content and are superseded by this authoritative state. Controller checkpoint `64425b3c` compacted this handoff (32 insertions / 3502 deletions vs parent `498d37cd`) with no research content. The durable record of the research/bookkeeping chain is `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`. No research content changed in this session.
