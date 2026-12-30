@@ -1,6 +1,6 @@
 # Agent handoff — Quant Markov Process
 
-## CURRENT AUTHORITATIVE STATE — 2026-12-30T12:35Z (re-verified at HEAD `66e72ece`; supersedes all prior blocks)
+## CURRENT AUTHORITATIVE STATE — 2026-12-30T15:05Z (re-verified at HEAD `b86bf1e4`; supersedes all prior blocks)
 **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION (re-verified at HEAD `66e72ece`, 2026-12-30T12:35Z).
 **HEAD:** `66e72ece` (controller bookkeeping-only checkpoint; parent `d7038dc9`); full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable.
 **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization). The bookkeeping chain `ea225091..HEAD` contains only controller checkpoints/diagnostics/handoff-only commits; `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; no research-content commit after `ea225091`.
@@ -422,3 +422,16 @@ All four checks re-run at `66e72ece` (2026-12-30T12:35Z). HEAD advanced by contr
 6. **Commit chain:** HEAD `66e72ece` is a controller bookkeeping-only checkpoint (parent `d7038dc9`); full chain recoverable from `git log ea225091..HEAD`; no research-content commit since `ea225091`.
 
 NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `66e72ece` at 2026-12-30T12:35Z. This handoff refresh is uncommitted for the controller to commit.
+
+---
+
+## Re-verification at HEAD `b86bf1e4` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `b86bf1e4` (2026-12-30T15:05Z). HEAD advanced by controller bookkeeping only (`66e72ece` -> `b86bf1e4`); no research content. `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing tracked junk `sha256sum`; protected files unchanged (empty diff vs `ea225091`); `data/` absent; working tree clean at verification start. `/tmp/qmp-venv` recreated from `requirements.txt` (Python 3.12.3).
+
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes); reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes; text after "REASON: " with trailing newline stripped) match on-disk (recomputed independently).
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** no flags EXIT:2 ("--execute-holdout not provided"); bad hash + `--execute-holdout` EXIT:2 (hash mismatch); good hash, no `--execute-holdout` EXIT:2 (not provided); good hash + `--execute-holdout` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed). All four messages and exit codes match.
+4. **Frozen 19-test subset:** `19 passed in 1.35s` EXIT:0 (`PYTHONPATH=. /tmp/qmp-venv/bin/python -m pytest tests/test_holdout_runner.py tests/test_holdout_runner_t5c.py -q`).
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `b86bf1e4` at 2026-12-30T15:05Z. This handoff refresh is uncommitted for the controller to commit.
