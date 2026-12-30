@@ -1198,3 +1198,21 @@ NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/
 ## One next task for the next agent
 
 Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `d2a23f16`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+
+---
+
+## Re-verification at HEAD `3274b0cf` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `3274b0cf` (2026-12-30T19:11Z). HEAD is a controller bookkeeping checkpoint; no research content. `data/` absent; protected files unchanged; working tree clean at verification start.
+
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes) matches on-disk.
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** all four cases match (EXIT:2 / EXIT:2 / EXIT:2 / EXIT:1 with FileNotFoundError on data).
+4. **Frozen 19-test subset:** `19 passed in 1.23s` EXIT:0.
+5. `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated).
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `3274b0cf` at 2026-12-30T19:11Z. This handoff refresh is uncommitted for the controller to commit.
+
+## CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT
+
+> Maintain quiescence. AGENT_STOP present; no eligible high-value research task remains. Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091`. Run the four checks (AGENT_STOP sha256s, frozen protocol hash, guard refusals, 19-test subset); confirm `data/` absent and protected/research-content diff vs `ea225091` empty; recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
