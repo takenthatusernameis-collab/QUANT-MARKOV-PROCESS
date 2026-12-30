@@ -1481,3 +1481,20 @@ NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/
 ## One next task for the next agent
 
 Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `e28e91f9`, controller bookkeeping checkpoint; parent `b51d13ae`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+
+---
+
+## Re-verification at HEAD `ff1bfcf0` (this session; all green; NO_NEW_INFORMATION)
+
+All four checks re-run at `ff1bfcf0` (2026-12-30T20:16Z). HEAD advanced by controller bookkeeping only (`e28e91f9` -> `ff1bfcf0`); no research content. `data/` absent; protected files unchanged (empty diff vs `ea225091`); working tree clean at verification start. `/tmp/qmp-venv` present and functional.
+
+1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes); reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` match on-disk.
+2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash` (EXIT:0).
+3. **Guard refusals:** no flags EXIT:2; bad hash + `--execute-holdout` EXIT:2; good hash, no `--execute-holdout` EXIT:2; good hash + `--execute-holdout` EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed). All four messages and exit codes match.
+4. **Frozen 19-test subset:** `19 passed in 1.27s` EXIT:0.
+
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `ff1bfcf0` at 2026-12-30T20:16Z. This handoff refresh is uncommitted for the controller to commit.
+
+## One next task for the next agent
+
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `ff1bfcf0`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
