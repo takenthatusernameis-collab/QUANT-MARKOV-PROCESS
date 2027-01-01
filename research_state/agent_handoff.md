@@ -2,7 +2,7 @@
 
 > **CURRENT AS OF 2027-01-01T20:19Z — HEAD `53892ad7` (controller checkpoint committing a handoff refresh; parent `66b69431`; handoff-only bookkeeping, no research content; 2+/0-). Re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; all other per-HEAD blocks and earlier copies are historical and superseded. Durable record: `git log ea225091..HEAD` (2,665 commits) plus `research_state/workflow_run_diagnostics.jsonl`.**
 
-## CURRENT AUTHORITATIVE STATE — 2027-01-01T20:22Z (re-verified at HEAD `f1f1c364`)
+## CURRENT AUTHORITATIVE STATE — 2027-01-01T20:22Z (re-verified at HEAD `e9da3c25`)
 
 - **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
 - **HEAD:** `53892ad7` (controller checkpoint committing a handoff refresh; parent `66b69431`; handoff-only bookkeeping, no research content; changes only `research_state/agent_handoff.md`, 2 insertions/0 deletions). Verified this session at 2027-01-01T20:19Z. Chain back to the last research-content commit: `53892ad7` ← `66b69431` ← `c1fbc48f` ← `5ac3057e` ← `c5412dde` ← `01602bd4` ← `9ad88f82` ← `86040738` ← `620f6f58` ← `3e6a6dbd` ← `89d22017` ← `a23ddaf4` ← `caecafdb` ← `843ff14c` ← `c7bbc249` ← `52689d5b` ← `e9c261bc` ← `c184fd81` ← `6af2c463` ← `e527b6f3` ← `a1fa76ba` ← `5e6fec24` ← `2c8b739f` ← `be90c9f4` ← `175d9f28` ← `8edcb593` ← ... (all controller-bookkeeping commits with identical results); `git log ea225091..HEAD` = 2,665 commits, and a pathspec-excluded scan found 0 commits touching anything other than `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, or pre-existing junk `sha256sum`. Any later controller-bookkeeping commit with no research content is acceptable.
@@ -42,7 +42,7 @@ The durable handoff's prior bounded task was the next stop-respecting quiescence
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `53892ad7071997b7332c332ad1f924e916fd1e59`; parent `66b6943137dbcb79ec4e1dc6037b91dcb984c209`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `e9da3c25e5a5472686e1f7f385d635f51985111e`; parent `f1f1c364`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ## Reproduction
 
@@ -98,4 +98,4 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 - Re-verified at HEAD `5ac3057e` (parent `c5412dde`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `c1fbc48f` (parent `5ac3057e`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 
-- Re-verified at HEAD `53892ad7` (parent `66b69431`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
+- Re-verified at HEAD `e9da3c25` (parent `f1f1c364`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
