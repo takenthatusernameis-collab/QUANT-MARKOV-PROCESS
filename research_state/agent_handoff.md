@@ -44,6 +44,10 @@ NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/
 >
 
 
+## Re-verification at HEAD `330101cf` (2027-01-01T04:21:10Z)
+
+All four checks green; `/tmp/qmp-venv` recreated from `requirements.txt` (Python 3.12.3) and functional; `data/` absent; protected files unchanged; working tree clean. NO_NEW_INFORMATION.
+
 ## One next task for the next agent
 
 Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `67ef1376`, controller bookkeeping-only checkpoint; parent `0d9478d0`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
