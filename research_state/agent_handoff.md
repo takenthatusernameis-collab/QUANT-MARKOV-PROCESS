@@ -42,7 +42,9 @@ The durable handoff's prior bounded task was the next stop-respecting quiescence
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `e9da3c25e5a5472686e1f7f385d635f51985111e`; parent `f1f1c364`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `97ccde39`; parent `f10112e7`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+
+Re-verified at HEAD `97ccde39` (parent `f10112e7`; controller checkpoint): all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working. `data/` absent; protected files unchanged.
 
 ## Reproduction
 
