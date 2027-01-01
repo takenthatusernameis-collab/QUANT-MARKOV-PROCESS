@@ -102,3 +102,5 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 
 - Re-verified at HEAD `f10112e7` (parent `e9da3c25`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `381ab74a` (parent `53892ad7`; controller checkpoint): all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working.
+
+Re-verified at HEAD `7b036290` (parent `381ab74a`; controller checkpoint): all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working.
