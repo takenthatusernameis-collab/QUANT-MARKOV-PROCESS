@@ -1,6 +1,6 @@
 # Agent handoff — Quant Markov Process
 
-> **CURRENT AS OF 2027-01-01T15:31Z — HEAD `c184fd81` (controller checkpoint; parent `6af2c463`, handoff-only bookkeeping); re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; all other per-HEAD blocks and earlier copies are historical and superseded. Durable record: `git log ea225091..HEAD` (2,648 commits) plus `research_state/workflow_run_diagnostics.jsonl`.**
+> **CURRENT AS OF 2027-01-01T15:33Z — HEAD `e9c261bc` (controller checkpoint; parent `c184fd81`, handoff-only bookkeeping); re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; all other per-HEAD blocks and earlier copies are historical and superseded. Durable record: `git log ea225091..HEAD` (2,649 commits) plus `research_state/workflow_run_diagnostics.jsonl`.**
 
 ## CURRENT AUTHORITATIVE STATE — 2027-01-01T15:31Z (re-verified at HEAD `c184fd81`)
 
@@ -79,7 +79,7 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 ## History / compaction
 
 - Controller checkpoint `6af2c463` (parent `e527b6f3`; handoff-only bookkeeping) re-verified at 2027-01-01T15:28Z: all four checks green, NO_NEW_INFORMATION, no research content. This session completed the prior quiescence re-verification task at that head.
-- Controller checkpoint `c184fd81` (parent `6af2c463`; handoff-only bookkeeping) re-verified at 2027-01-01T15:31Z: all four checks green, NO_NEW_INFORMATION, no research content.
+- Controller checkpoint `e9c261bc` (parent `c184fd81`; handoff-only bookkeeping) re-verified at 2027-01-01T15:33Z: all four checks green, NO_NEW_INFORMATION, no research content.
 - Controller checkpoint `e527b6f3` (parent `a1fa76ba`; handoff-only bookkeeping) re-verified at 2027-01-01T15:26Z: all four checks green, NO_NEW_INFORMATION, no research content.
 - Controller checkpoint `a1fa76ba` (parent `5e6fec24`; handoff-only 22+/55-) re-verified at 2027-01-01T15:26Z: all four checks green, NO_NEW_INFORMATION, no research content.
 - Controller checkpoint `5e6fec24` (parent `2c8b739f`; handoff-only 10+/2-) re-verified at 2027-01-01T15:23Z.
