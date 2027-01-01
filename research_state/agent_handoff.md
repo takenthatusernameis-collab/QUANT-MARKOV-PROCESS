@@ -42,7 +42,7 @@ The durable handoff's prior bounded task was the next stop-respecting quiescence
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `8604073850ff8ca6db23e68448df7864b860a866`; parent `620f6f58fc05a1fc5c42b0ebc0841715133a89fa`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `c5412dde9397359e5c2e7d17745c628cacc9efd6`; parent `620f6f58fc05a1fc5c42b0ebc0841715133a89fa`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ## Reproduction
 
@@ -94,4 +94,4 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 - `git log ea225091..HEAD` = 2,658 commits at current HEAD (`86040738`), all checkpoint/bookkeeping/diagnostics captures; a pathspec-excluded scan found 0 non-bookkeeping commits. (At `620f6f58` the count was 2,657; at `89d22017` 2,655; at `a23ddaf4` 2,654; at `caecafdb` 2,653; at `c7bbc249` 2,651; at `c184fd81` 2,648.) No research content changed in this session; all blocks are NO_NEW_INFORMATION at controller-bookkeeping commits.
 - Re-verified at HEAD `9ad88f82` (parent `86040738`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `01602bd4` (parent `9ad88f82`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
-- Durable record: `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`. This handoff is compacted; earlier per-HEAD blocks are historical and superseded by the current authoritative block above.
+- Re-verified at HEAD `c5412dde` (parent `9ad88f82`? controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
