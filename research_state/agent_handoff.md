@@ -81,7 +81,7 @@ The durable handoff's prior bounded task was the next stop-respecting quiescence
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `cb7117b1`; parent `721b3b41`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `1bf7ad6f`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 Re-verified at HEAD `cb7117b1` (parent `721b3b41`; controller checkpoint; handoff-only bookkeeping): all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `721b3b41` is superseded by this current-HEAD check.
 
@@ -171,3 +171,7 @@ HEAD `dfc22f72` is a controller checkpoint (parent `b69cf030`; handoff-only book
 ## Re-verification at HEAD `cb7117b1` (this session; all green; NO_NEW_INFORMATION)
 
 HEAD `cb7117b1` is a controller checkpoint (parent `721b3b41`; handoff-only bookkeeping). All four checks re-run at `cb7117b1` (all green): AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0. NO_NEW_INFORMATION. No research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `721b3b41` superseded.
+
+## Re-verification at HEAD `1bf7ad6f` (this session; all green; NO_NEW_INFORMATION)
+
+HEAD `1bf7ad6f` is a controller checkpoint (parent `cb7117b1`; handoff-only bookkeeping). All four checks re-run at `1bf7ad6f` (all green): AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0. NO_NEW_INFORMATION. No research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `cb7117b1` superseded.
