@@ -1,21 +1,21 @@
 # Agent handoff — Quant Markov Process
 
-> **CURRENT AS OF 2027-01-01T09:31:09Z — HEAD `af577264` controller bookkeeping-only checkpoint (parent `8f722316`); re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; every other per-HEAD block and earlier copy is historical and superseded. This handoff is the compacted version originally committed at `635c8b4e`; the durable record of the research/bookkeeping chain is `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`.**
+> **CURRENT AS OF 2027-01-01T09:32:30Z — HEAD `40e08d2d` controller bookkeeping-only checkpoint (parent `af577264`); re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; every other per-HEAD block and earlier copy is historical and superseded. This handoff is the compacted version originally committed at `635c8b4e`; the durable record of the research/bookkeeping chain is `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`.**
 
-## CURRENT AUTHORITATIVE STATE — 2027-01-01T08:29:44Z (re-verified at HEAD `38a8662c`)
+## CURRENT AUTHORITATIVE STATE — 2027-01-01T09:32:30Z (re-verified at HEAD `40e08d2d`)
 
 - **Status:** QUIESCENT / STOP_ACTIVE — validation-only research cycle closed; NO_NEW_INFORMATION.
-- **HEAD:** `69bf9c8d` (controller bookkeeping-only checkpoint; parent `38a8662c`; touches only `research_state/agent_handoff.md`; commits prior `38a8662c` refresh; no research content). Current HEAD re-verified this session (2027-01-01T08:30:18Z). `38a8662c`, `763f1868`, `a3197858`, `3f24e653`, and the earlier bookkeeping chain remain bookkeeping-only with identical results. Any later controller-bookkeeping commit with no research content is acceptable.
+- **HEAD:** `40e08d2d` (controller bookkeeping-only checkpoint; parent `af577264`; touches only `research_state/agent_handoff.md`; commits the prior `af577264` refresh; no research content). Current HEAD re-verified this session (2027-01-01T09:32:30Z). `af577264`, `38a8662c`, `763f1868`, `a3197858`, `3f24e653`, and the earlier bookkeeping chain remain bookkeeping-only with identical results. Any later controller-bookkeeping commit with no research content is acceptable.
 - **Verified research HEAD:** `ea225091` (last research-content commit; do not move without authorization). `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum`; no research-content commit after `ea225091`.
-- **Working tree:** clean at verification start (2027-01-01T08:29:44Z); this in-place refresh adds no research content and is left for the controller to commit.
+- **Working tree:** clean at verification start (2027-01-01T09:32:30Z); this in-place refresh adds no research content and is left for the controller to commit.
 
 - **Scope:** `data/` absent (so the locked holdout cannot execute and was not run); protected files `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/main.yml` unchanged (empty diff vs `ea225091`).
-- **Environment:** `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated). Frozen 19-test subset passes (`19 passed` at re-verification at `38a8662c`).
+- **Environment:** `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated). Frozen 19-test subset passes (`19 passed` at re-verification at `40e08d2d`).
 
 
-## Re-verification at HEAD `38a8662c` (this session; all green; NO_NEW_INFORMATION)
+## Re-verification at HEAD `40e08d2d` (this session; all green; NO_NEW_INFORMATION)
 
-HEAD `38a8662c` is a controller bookkeeping-only checkpoint (parent `2cd36be9`; touches only `research_state/agent_handoff.md`; commits the prior `763f1868` refresh; no research content). `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum`; protected files unchanged (empty diff vs `ea225091`); `data/` absent; working tree clean at verification start (2027-01-01T08:29:44Z). All four checks re-run at `38a8662c` (all green):
+HEAD `40e08d2d` is a controller bookkeeping-only checkpoint (parent `af577264`; touches only `research_state/agent_handoff.md`; commits the prior `8f722316`/`af577264` refresh chain; no research content). `git diff --name-only ea225091..HEAD` lists only `research_state/agent_handoff.md`, `research_state/workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum`; protected files unchanged (empty diff vs `ea225091`); `data/` absent; working tree clean at verification start (2027-01-01T09:32:30Z). All four checks re-run at `40e08d2d` (all green):
 
 1. **AGENT_STOP:** whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes); reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes after the `REASON: ` marker with the trailing newline stripped) match on-disk (recomputed independently).
 2. **Frozen protocol hash:** `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches `sha256sum research/specifications/holdout_evaluation_protocol.md` and `PYTHONPATH=. /tmp/qmp-venv/bin/python -m src.holdout_runner --print-protocol-hash` (EXIT:0).
@@ -24,29 +24,29 @@ HEAD `38a8662c` is a controller bookkeeping-only checkpoint (parent `2cd36be9`; 
 
 5. `/tmp/qmp-venv` present and functional (Python 3.12.3; not recreated).
 
-6. **Commit chain:** HEAD `38a8662c` is a controller bookkeeping-only checkpoint (parent `2cd36be9`; touches only `research_state/agent_handoff.md`; commits the prior `763f1868` refresh; no research content); `git log ea225091..HEAD` contains only checkpoint/bookkeeping commits plus the pre-existing diagnostics captures (2,592 commits); no research-content commit since `ea225091`.
+6. **Commit chain:** HEAD `40e08d2d` is a controller bookkeeping-only checkpoint (parent `af577264`; touches only `research_state/agent_handoff.md`; commits the prior `8f722316` refresh; no research content); `git log ea225091..HEAD` contains only checkpoint/bookkeeping commits plus the pre-existing diagnostics captures (2,592 commits); no research-content commit since `ea225091`.
 
-NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `38a8662c` at 2027-01-01T08:29:44Z. This handoff refresh is uncommitted for the controller to commit.
+NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/push from inside Kilo. Re-verified at HEAD `40e08d2d` at 2027-01-01T09:32:30Z. This handoff refresh is uncommitted for the controller to commit.
 
 
 ## CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT (copy-paste ready — authoritative)
 
 >
-> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`. Verify `AGENT_STOP` is present and valid: the whole-file sha256 must be `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes) and the reason sha256 must be `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes after the `REASON: ` marker with the trailing newline stripped). Confirm the current HEAD is `af577264` (or any newer controller-bookkeeping commit); it touches only `research_state/agent_handoff.md` and contains no research content. Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable. Confirm the working tree is clean and `data/` is absent.
+> At session start, read `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, and `research_state/agent_handoff.md`. Verify `AGENT_STOP` is present and valid: the whole-file sha256 must be `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes) and the reason sha256 must be `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes after the `REASON: ` marker with the trailing newline stripped). Confirm the current HEAD is `40e08d2d` (or any newer controller-bookkeeping commit); it touches only `research_state/agent_handoff.md` and contains no research content. Full chain recoverable from `git log ea225091..HEAD`; any later controller-bookkeeping commit with no research content is acceptable. Confirm the working tree is clean and `data/` is absent.
 >
 > Re-verify only if a checkpoint-eligible change exists since verified research HEAD `ea225091`. Run the four checks: (1) AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (963 bytes whole; reason = text after "REASON: " with trailing newline stripped, 954 bytes) match on-disk; (2) frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches both the file and `--print-protocol-hash`; (3) guard refusals — no flags EXIT:2 ("--execute-holdout not provided"), bad `--protocol-hash` + `--execute-holdout` EXIT:2 (hash mismatch), good hash no execute EXIT:2 (not provided), good hash + execute EXIT:1 (`FileNotFoundError: features data not found .../data/processed/features.parquet`; holdout not executed); (4) frozen 19-test subset `19 passed` EXIT:0. Confirm `data/` is absent, the protected/research-content diff vs `ea225091` is empty (only handoff, `workflow_run_diagnostics.jsonl`, and pre-existing junk `sha256sum` differ), and the working tree is clean.
 >
 > Durable task: maintain quiescence. `AGENT_STOP` is present and valid; no eligible high-value research task remains. Per `research/final_decision_report.md`, `RESEARCH_MORE` is conditional on materially different model families/state representations or cost/decision assumptions. Re-verify only if a checkpoint-eligible change exists since `ea225091`. Quiescence maintained. NO_NEW_INFORMATION.
 >
-> Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `af577264`; parent `8f722316`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+> Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `40e08d2d`; parent `af577264`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
 >
-> This handoff was re-verified at HEAD `af577264` at 2027-01-01T09:31:09Z; this in-place refresh is uncommitted for the controller to commit. No research was started and the locked holdout was not executed.
+> This handoff was re-verified at HEAD `40e08d2d` at 2027-01-01T09:32:30Z; this in-place refresh is uncommitted for the controller to commit. No research was started and the locked holdout was not executed.
 >
 
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `af577264`; parent `8f722316`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `40e08d2d`; parent `af577264`; full chain recoverable from `git log ea225091..HEAD`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report it to the coordinator and await explicit authorization. Do not commit/push; do not edit `AGENTS.md`, `MARKOV_RESEARCH_PROMPT.md`, `.github/workflows/*`, or run the locked holdout without explicit authorization. Never read, print, or use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 
 ## Reproduction
@@ -84,6 +84,7 @@ test -d data && echo EXISTS || echo absent
 
 ## History / compaction
 
+- Controller checkpoint `40e08d2d` (parent `af577264`; bookkeeping-only) re-verified at 2027-01-01T09:32:30Z.
 - Controller checkpoint `af577264` (parent `8f722316`; bookkeeping-only) re-verified at 2027-01-01T09:31:09Z.
 - Controller checkpoint `8f722316` (parent `71a4f652`; bookkeeping-only) re-verified at 2027-01-01T09:28:51Z.
 - Controller checkpoint `38a8662c` (parent `2cd36be9`; bookkeeping-only) re-verified at 2027-01-01T08:29:44Z.
