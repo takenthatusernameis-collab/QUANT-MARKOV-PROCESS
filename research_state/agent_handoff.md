@@ -42,7 +42,7 @@ The durable handoff's prior bounded task was the next stop-respecting quiescence
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `c5412dde9397359e5c2e7d17745c628cacc9efd6`; parent `620f6f58fc05a1fc5c42b0ebc0841715133a89fa`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `c1fbc48fad4e8fd901816b0f2ebd7eec5a6d4c23`; parent `5ac3057e`); re-run the four checks above; refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent (it is not persisted across sessions). If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ## Reproduction
 
@@ -96,3 +96,4 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 - Re-verified at HEAD `01602bd4` (parent `9ad88f82`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `c5412dde` (parent `9ad88f82`? controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `5ac3057e` (parent `c5412dde`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
+- Re-verified at HEAD `c1fbc48f` (parent `5ac3057e`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
