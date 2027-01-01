@@ -1,6 +1,6 @@
 # Agent handoff — Quant Markov Process
 
-> **CURRENT AS OF 2027-01-01T11:25Z — HEAD `55bd4264` controller checkpoint; re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; every other per-HEAD block and earlier copy is historical and superseded. This handoff is compacted; the durable record of the research/bookkeeping chain is `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`.**
+> **CURRENT AS OF 2027-01-01T11:26Z — HEAD `de706f71` controller checkpoint; re-verified this session, all four checks green, NO_NEW_INFORMATION. `data/` absent; protected files unchanged; working tree clean at verification start. Status: QUIESCENT / STOP_ACTIVE, NO_NEW_INFORMATION. The authoritative copy-paste task for the next agent is the single `CLEAR INITIAL TASK MESSAGE FOR THE NEXT AGENT` block below; every other per-HEAD block and earlier copy is historical and superseded. This handoff is compacted; the durable record of the research/bookkeeping chain is `git log ea225091..HEAD` plus `research_state/workflow_run_diagnostics.jsonl`.**
 
 ## CURRENT AUTHORITATIVE STATE — 2027-01-01T11:25Z (re-verified at HEAD `55bd4264`)
 
