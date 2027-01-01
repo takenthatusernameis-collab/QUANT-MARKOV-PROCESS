@@ -98,4 +98,4 @@ git log --oneline ea225091..HEAD -- . ':!research_state/agent_handoff.md' ':!res
 - Re-verified at HEAD `5ac3057e` (parent `c5412dde`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 - Re-verified at HEAD `c1fbc48f` (parent `5ac3057e`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
 
-- Re-verified at HEAD `e9da3c25` (parent `f1f1c364`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
+- Re-verified at HEAD `f10112e7` (parent `e9da3c25`; controller checkpoint): all four checks green, NO_NEW_INFORMATION, no research content; `/tmp/qmp-venv` present and working (19 passed EXIT:0).
