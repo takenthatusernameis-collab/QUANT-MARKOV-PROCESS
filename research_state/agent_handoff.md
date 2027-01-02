@@ -1,3 +1,7 @@
+## Re-verification at HEAD `da7e0b88` (this session; all green; NO_NEW_INFORMATION)
+
+Controller checkpoint `da7e0b88` (parent `55d4ee29`, 2027-01-02T05:17Z, 2,741 commits since `ea225091`, 0 non-bookkeeping commits; handoff-only). Re-ran all four checks: AGENT_STOP whole-file sha256 `8cd582d3d0bd58f5c54b06fade11b0ccf772d117cc9b7764c7fae43527e9af1c` (963 bytes) and reason sha256 `4ae222a6d1b3bec910f80bbda34a7124c275ef453e69ecb772579b08982947f7` (954 bytes) match on-disk; frozen protocol hash `50aa8a4feff29de41a03c0d63e998d6b15f12ccd979825800d02c7dbe4166062` matches file and `--print-protocol-hash` (EXIT:0); guard refusals EXIT:2/2/2/1; frozen 19-test subset `19 passed` EXIT:0. `/tmp/qmp-venv` present (Python 3.12.3); `data/` absent; working tree clean at verification start; protected-file diff empty. NO_NEW_INFORMATION. No research started; locked holdout not executed. This in-place refresh is uncommitted for the controller to commit.
+
 # Agent handoff — Quant Markov Process
 
 ## Re-verification at HEAD `55d4ee29` (this session; all green; NO_NEW_INFORMATION)
@@ -73,7 +77,7 @@ The controller then committed this handoff-only refresh as `4b105e1b` (parent `6
 
 ## One next task for the next agent
 
-Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `55d4ee29`); re-run the four checks (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0); refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
+Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `da7e0b88`); re-run the four checks (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0); refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 ## Verified HEAD chain (all controller-bookkeeping commits; no research content)
 
