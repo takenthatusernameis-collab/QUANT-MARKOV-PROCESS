@@ -39,8 +39,10 @@ NO_NEW_INFORMATION. No research started, no holdout execution/tuning, no commit/
 
 - `784b098f` (controller checkpoint after `4f100e62`) re-verified at 2027-01-02T00:09Z: all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `4f100e62` superseded.
 
-## One next task for the next agent
+## Re-verification at HEAD `76fafe3f` (2027-01-02T00:10Z)
+All four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `4f100e62`/`784b098f` superseded.
 
+## One next task for the next agent
 Bounded task: perform the next stop-respecting quiescence re-verification at whatever controller-bookkeeping HEAD is current (currently `4f100e62`); re-run the four checks (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0); refresh this handoff in place as NO_NEW_INFORMATION if identical. Recreate `/tmp/qmp-venv` from `requirements.txt` if absent. If a checkpoint-eligible research change exists since `ea225091`, do NOT start autonomous research; report to the coordinator and await explicit authorization. Do not commit/push; do not edit protected files or run the locked holdout without authorization. Never read/print/use `GITHUB_TOKEN`/`GH_TOKEN`.
 
 Re-verified at HEAD `4f100e62` (parent `6830c70e`; controller checkpoint, no research content): all four checks green (AGENT_STOP sha256 `8cd582d3...` + reason `4ae222a6...`; protocol hash `50aa8a4f...`; guard refusals EXIT:2/2/2/1; 19 passed EXIT:0), NO_NEW_INFORMATION, no research content; `data/` absent; protected files unchanged; `/tmp/qmp-venv` present and working. `16b891a3`/`16c84e36`/`6830c70e` superseded.
